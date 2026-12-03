@@ -132,14 +132,14 @@ export const pad = (n: number) => String(n).padStart(3, '0')
 export const photo = (r: Recipe) => r.image
 
 export type Sort = 'number' | 'active' | 'wash' | 'old'
-export interface Query { q: string; groups: Group[]; prot: string[]; cui: string[]; style: string[]; kid: boolean; sort: Sort }
+export interface Query { q: string; groups: Group[]; prot: string[]; cui: string[]; style: string[]; kid: boolean; sai?: boolean; sort: Sort }
 /** Default: what hasn't been cooked for the longest time (falls back to card order without the family link). */
-export const emptyQuery = (): Query => ({ q: '', groups: [], prot: [], cui: [], style: [], kid: false, sort: 'old' })
+export const emptyQuery = (): Query => ({ q: '', groups: [], prot: [], cui: [], style: [], kid: false, sai: false, sort: 'old' })
 /** The sort actually used: "not cooked lately" needs the Control Center's history. */
 export const effectiveSort = (q: Query, facets: Facets): Sort => (q.sort === 'old' && !Object.keys(facets).length ? 'number' : q.sort)
 
 /** What the family's Recettes sheet says about a dish (filled in by the Control Center link). */
-export interface Facet { prot?: string; cui?: string; style?: string[]; kid?: boolean; last?: string }
+export interface Facet { prot?: string; cui?: string; style?: string[]; kid?: boolean; last?: string; /** In peak season in San Diego around next week (Recettes « Saison »). */ sai?: boolean }
 export type Facets = Record<string, Facet>
 
 export function search(list: Recipe[], query: Query, facets: Facets = {}): Recipe[] {
@@ -151,6 +151,7 @@ export function search(list: Recipe[], query: Query, facets: Facets = {}): Recip
       && (!query.groups.length || query.groups.includes(r.group))
       && any(query.prot, f.prot ? [f.prot] : []) && any(query.cui, f.cui ? [f.cui] : []) && any(query.style, f.style || [])
       && (!query.kid || !!f.kid)
+      && (!query.sai || !!f.sai)
   })
   const big = 1e9, sort = effectiveSort(query, facets)
   if (sort === 'active') out.sort((a, b) => (a.activeMin ?? big) - (b.activeMin ?? big) || a.number - b.number)

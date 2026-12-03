@@ -46,6 +46,7 @@ export function toFacets(recipes: unknown): Facets {
     if (r.cui) f.cui = String(r.cui)
     if (Array.isArray(r.style) && r.style.length) f.style = r.style.map(String)
     if (r.kid === true) f.kid = true
+    if (r.sai === true) f.sai = true
     if (r.last) f.last = String(r.last)
     out[fold(String(r.t))] = f
   }

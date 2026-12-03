@@ -2,7 +2,7 @@ import { hideImg } from '../ui'
 import { useEffect, useRef, useState } from 'preact/hooks'
 import { Chips, Icon, Sheet } from '../ui'
 import { createStore } from '../lib/store'
-import { effectiveSort, emptyQuery, GROUPS, pad, photo, RECIPES, search, type Group, type Query, type Recipe, type Sort } from '../lib/recipes'
+import { effectiveSort, emptyQuery, fold, GROUPS, pad, photo, RECIPES, search, type Group, type Query, type Recipe, type Sort } from '../lib/recipes'
 import { cuisines, family, proteins, styles } from '../lib/family'
 import { go } from '../lib/engine'
 import { comingDinners } from '../lib/family'
@@ -40,13 +40,14 @@ const flip = <T,>(list: T[], v: T) => (list.includes(v) ? list.filter((x) => x !
 const pairs = (list: string[]): [string, string][] => list.map((v) => [v, v])
 
 export function Row({ r }: { r: Recipe }) {
+  const sai = !!family.use().facets[fold(r.title)]?.sai
   const meta = [groupLabel(r), r.activeMin != null ? `${r.activeMin} min actif` : '', washLabel(r)].filter(Boolean)
   return (
     <button class="rrow press" onClick={() => go(`#/r/${r.number}`)}>
       <span class="pic rthumb">{photo(r) && <img onError={hideImg} src={photo(r)} alt="" loading="lazy" width="96" height="72" />}</span>
       <span class="grow">
         <span class="rtitle"><span class="rnum num">{pad(r.number)}</span> {r.title}</span>
-        <span class="rmeta">{meta.join(' · ')}</span>
+        <span class="rmeta">{sai && <span class="sai">De saison</span>}{sai && meta.length ? ' · ' : ''}{meta.join(' · ')}</span>
       </span>
     </button>
   )
@@ -63,7 +64,7 @@ export function Recipes() {
   const prots = proteins(fam.facets)
   const sort = effectiveSort(q, fam.facets)
   const defaultSort = effectiveSort(emptyQuery(), fam.facets)
-  const extra = q.groups.length + q.cui.length + q.style.length + (q.kid ? 1 : 0) + (sort !== defaultSort ? 1 : 0)
+  const extra = q.groups.length + q.cui.length + q.style.length + (q.kid ? 1 : 0) + (q.sai ? 1 : 0) + (sort !== defaultSort ? 1 : 0)
   const sorts: [Sort, string][] = []
   if (linked) sorts.push(['old', 'Pas fait depuis longtemps'])
   sorts.push(['number', 'Numéro'], ['active', 'Temps actif'], ['wash', 'Moins de vaisselle'])
@@ -96,7 +97,7 @@ export function Recipes() {
           {linked ? <>
             <div><div class="label">Cuisine</div><Chips options={pairs(cuisines(fam.facets))} value={q.cui} onToggle={(v) => set({ cui: flip(q.cui, v) })} /></div>
             <div><div class="label">Style</div><Chips options={pairs(styles(fam.facets))} value={q.style} onToggle={(v) => set({ style: flip(q.style, v) })} /></div>
-            <div><div class="label">Aussi</div><Chips options={[['kid', 'Facile pour enfants']]} value={q.kid ? ['kid'] : []} onToggle={() => set({ kid: !q.kid })} /></div>
+            <div><div class="label">Aussi</div><Chips options={[['kid', 'Facile pour enfants'], ['sai', 'De saison']]} value={[q.kid ? 'kid' : '', q.sai ? 'sai' : ''].filter(Boolean)} onToggle={(v) => set(v === 'kid' ? { kid: !q.kid } : { sai: !q.sai })} /></div>
           </> : <div class="muted">Protéine, Cuisine, Style et « Pas fait depuis longtemps » viennent du Control Center : ouvrez une fois le lien famille dans Chrome sur ce téléphone.</div>}
         </Sheet>
       )}

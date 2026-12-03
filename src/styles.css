@@ -102,6 +102,7 @@ svg { width: 24px; height: 24px; flex-shrink: 0; }
 .rtitle { display: block; font-size: 18px; font-weight: 600; line-height: 1.25; }
 .rnum { color: var(--gold-text); font-weight: 700; font-size: 15px; }
 .rmeta { display: block; color: var(--muted); font-size: 15px; margin-top: 3px; }
+.rmeta .sai { color: var(--success); font-weight: 600; }
 
 /* Recipe page */
 .back { min-height: 44px; display: inline-flex; align-items: center; gap: 4px; font-size: 16px; font-weight: 600; align-self: flex-start; padding-right: 12px; margin-left: -6px; }

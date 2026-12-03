@@ -55,6 +55,8 @@ describe('searching', () => {
     expect(search(RECIPES, q({ prot: ['Poulet'] }), facets).map((r) => r.number)).toEqual([27])
     expect(search(RECIPES, q({ style: ['Riz'], kid: true }), facets).map((r) => r.number)).toEqual([27])
     expect(search(RECIPES, q({ cui: ['Italien'] }), facets)).toEqual([])
+    const seasonal = toFacets([{ t: 'Chicken Satay Bake', sai: true }, { t: 'Macaroni Salad' }])
+    expect(search(RECIPES, q({ sai: true }), seasonal).map((r) => r.number)).toEqual([27])
   })
   it('defaults to "not cooked lately": never cooked first, then oldest, then dishes not on the family list', () => {
     const facets = toFacets([{ t: 'Chicken Satay Bake', last: '2026-10-01' }, { t: 'Thai Green Curry', last: '2026-06-01' }, { t: 'Ancho Chicken Salad' }])
