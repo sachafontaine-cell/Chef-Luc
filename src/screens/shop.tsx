@@ -13,6 +13,7 @@ import { afterSend, dinnerKey, setPicked, setStore, shop, toggleExtra, toggleHav
 import { answerText, generate, LucError, withModels } from '../lib/gemini'
 import { parsePrep, prepBody, readJson } from '../lib/luc'
 import { go } from '../lib/engine'
+import { CoziSheet, coziDraft } from './cozi'
 
 export const recipeForDish = (dish: string) => recipeByTitle(dish)
 
@@ -44,6 +45,8 @@ export function Shop() {
   const fam = family.use(), sh = shop.use(), cfg = settings.use()
   versions.use(); drafts.use()
   const [adding, setAdding] = useState(false)
+  const [items, setItems] = useState(false)
+  const draftN = coziDraft.use().items.length
   const [send, setSend] = useState<{ s: 'idle' } | { s: 'confirm' } | { s: 'busy' } | { s: 'done'; msg: string } | { s: 'error'; msg: string }>({ s: 'idle' })
   const [prepState, setPrepState] = useState<{ busy?: boolean; err?: string }>({})
   const [showPantry, setShowPantry] = useState(false)
@@ -123,7 +126,8 @@ export function Shop() {
   return (
     <>
       <div class="main"><div class="stack">
-        <h1 class="headline">Épicerie</h1>
+        <div class="shop-h"><h1 class="headline">Épicerie</h1>
+          {key && fam.cozi && <button class="btn btn-secondary btn-sm press" onClick={() => setItems(true)}><Icon.cart />Ajouter des articles{draftN ? ` (${draftN})` : ''}</button>}</div>
 
         <section>
           <h2 class="label">Repas à venir</h2>
@@ -210,6 +214,7 @@ export function Shop() {
         </>}
       </div>}
       {adding && <AddSheet onClose={() => setAdding(false)} />}
+      {items && <CoziSheet stores={cfg.stores} onClose={() => setItems(false)} onSent={(msg) => { setItems(false); setSend({ s: 'done', msg }) }} />}
     </>
   )
 }
