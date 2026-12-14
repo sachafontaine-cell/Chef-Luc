@@ -32,7 +32,7 @@ function Tonight() {
 const query = createStore<Query>(emptyQuery())
 let scrollTop = 0
 
-const GROUP_ONE: Record<Group, string> = { main: 'Plat', side: 'Accompagnement', soup: 'Soupe', dessert: 'Dessert', breakfast: 'Petit-déjeuner', basics: 'Sauce ou base', batch: 'En lot', household: 'Maison' }
+const GROUP_ONE: Record<Group, string> = { main: 'Plat', side: 'Accompagnement', soup: 'Soupe', dessert: 'Dessert', breakfast: 'Petit-déjeuner', basics: 'Sauce ou base', batch: 'En lot', drinks: 'Boisson', household: 'Maison' }
 export const groupLabel = (r: Recipe) => GROUP_ONE[r.group]
 export const washLabel = (r: Recipe) => (r.washCount ? `${r.washCount} à laver` : '')
 

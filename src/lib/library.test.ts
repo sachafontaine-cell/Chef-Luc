@@ -14,18 +14,18 @@ describe('recipes from Drive', () => {
     expect(recipe(169)!.title).toBe('Marry Me Chicken')
   })
   it('takes a newer recipe file, with a photo from the app, and keeps it for next time', () => {
-    const added = { number: 170, title: 'Lentil Soup', meta: '', category: 'Soup', yield: 'Dinner 4 + 2 small lunches', active: '15 min Active', total: '40 min Total', household: false,
+    const added = { number: 176, title: 'Lentil Soup', meta: '', category: 'Soup', yield: 'Dinner 4 + 2 small lunches', active: '15 min Active', total: '40 min Total', household: false,
       tools: ['Instant Pot, board'], mise: ['Red lentils 300 g: rinse'], ingredient_groups: [], steps: [{ label: 'Cook', text: 'High 8 min.' }], notes: [], image_data: 'data:image/jpeg;base64,AAAA' }
     expect(useRemoteLibrary([...bundled, added], BUNDLED_VERSION + 1)).toBe(true)
-    expect(RECIPES.length).toBe(170)
+    expect(RECIPES.length).toBe(bundled.length + 1)
     expect(recipeByTitle('lentil soup')!.image).toBe('data:image/jpeg;base64,AAAA')
-    expect(recipe(170)!.activeMin).toBe(15)
+    expect(recipe(176)!.activeMin).toBe(15)
     expect(JSON.parse(saved.get('chef-luc:library')!).version).toBe(BUNDLED_VERSION + 1)
   })
   it('ignores an older file and broken entries', () => {
     expect(useRemoteLibrary([], BUNDLED_VERSION)).toBe(false)
     expect(useRemoteLibrary([{ title: 'no number' }, ...bundled], BUNDLED_VERSION + 2)).toBe(true)
-    expect(RECIPES.length).toBe(169)
+    expect(RECIPES.length).toBe(bundled.length)
   })
 })
 

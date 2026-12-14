@@ -11467,5 +11467,382 @@
   "source": "Imose",
   "image": "thumbs/169.jpg",
   "image_note": "photo supplied by Sacha (cropped)"
+ },
+ {
+  "number": 170,
+  "title": "Daiquiri",
+  "meta": "Drink · Makes 1 drink | 3 min Active | 18 min Total (frozen glass)",
+  "tools": [
+   "Shaker tins, jigger, Hawthorne strainer, citrus press, coupe glass"
+  ],
+  "mise": [
+   "Coupe glass: into the freezer",
+   "Lime 1: halve, juice 30 ml (1 oz)",
+   "Caster sugar 12 g (1 tbsp)",
+   "White rum 60 ml (2 oz)",
+   "Ice"
+  ],
+  "ingredient_groups": [
+   {
+    "label": "Tools",
+    "items": [
+     "Shaker tins, jigger, Hawthorne strainer, citrus press, coupe glass"
+    ]
+   },
+   {
+    "label": "Mise en place (clockwise, in order of use)",
+    "items": [
+     "Coupe glass: into the freezer",
+     "Lime 1: halve, juice 30 ml (1 oz)",
+     "Caster sugar 12 g (1 tbsp)",
+     "White rum 60 ml (2 oz)",
+     "Ice"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "label": "Chill",
+    "text": "Coupe in the freezer 15 min."
+   },
+   {
+    "label": "Build",
+    "text": "Lime juice, sugar and rum in the small tin; stir 5 sec to start the sugar dissolving."
+   },
+   {
+    "label": "Shake",
+    "text": "Fill with ice; shake hard 12 sec."
+   },
+   {
+    "label": "Serve",
+    "text": "Strain into the frozen coupe. No garnish."
+   }
+  ],
+  "notes": [
+   "Balance: taste from the tin. Too sharp: a pinch more sugar. Too sweet: a splash of lime.",
+   "Class rules: freeze your glasses, make your own ice, balance every drink, fresh ingredients only."
+  ],
+  "category": "Drink",
+  "yield": "Makes 1 drink",
+  "active": "3 min Active",
+  "total": "18 min Total (frozen glass)",
+  "household": false,
+  "source": "Cocktail class",
+  "image": "thumbs/170.jpg"
+ },
+ {
+  "number": 171,
+  "title": "Mojito",
+  "meta": "Drink · Makes 1 drink | 4 min Active | 4 min Total",
+  "tools": [
+   "Tall glass, muddler, jigger, bar spoon"
+  ],
+  "mise": [
+   "Lime 1: cut into 4 wedges",
+   "Caster sugar 12 g (1 tbsp)",
+   "Mint 8 leaves, plus 1 sprig for the bouquet",
+   "White rum 60 ml (2 oz)",
+   "Ice; soda water 15 ml (1 small splash)"
+  ],
+  "ingredient_groups": [
+   {
+    "label": "Tools",
+    "items": [
+     "Tall glass, muddler, jigger, bar spoon"
+    ]
+   },
+   {
+    "label": "Mise en place (clockwise, in order of use)",
+    "items": [
+     "Lime 1: cut into 4 wedges",
+     "Caster sugar 12 g (1 tbsp)",
+     "Mint 8 leaves, plus 1 sprig for the bouquet",
+     "White rum 60 ml (2 oz)",
+     "Ice; soda water 15 ml (1 small splash)"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "label": "Muddle",
+    "text": "Lime wedges in the tall glass, sugar on top; press gently to release the juice and peel oils."
+   },
+   {
+    "label": "Mint",
+    "text": "Clap the leaves between your palms to wake the aroma; drop them in. Add the rum."
+   },
+   {
+    "label": "Churn",
+    "text": "Fill the glass ¾ with ice. Lift the lime and mint up through the drink with the bar spoon 10 sec, to chill and dilute."
+   },
+   {
+    "label": "Top",
+    "text": "Ice to the rim, then the splash of soda."
+   },
+   {
+    "label": "Garnish",
+    "text": "Clap the mint sprig and tuck it in as a bouquet, for aroma."
+   }
+  ],
+  "notes": [
+   "Muddle gently: torn, crushed mint turns bitter."
+  ],
+  "category": "Drink",
+  "yield": "Makes 1 drink",
+  "active": "4 min Active",
+  "total": "4 min Total",
+  "household": false,
+  "source": "Cocktail class",
+  "image": "thumbs/171.jpg"
+ },
+ {
+  "number": 172,
+  "title": "Dark 'n' Stormy",
+  "meta": "Drink · Makes 1 drink | 2 min Active | 2 min Total",
+  "tools": [
+   "Tall glass, jigger"
+  ],
+  "mise": [
+   "Lime ½",
+   "Dark rum 60 ml (2 oz)",
+   "Ginger beer 180 ml (6 oz), cold",
+   "Ice"
+  ],
+  "ingredient_groups": [
+   {
+    "label": "Tools",
+    "items": [
+     "Tall glass, jigger"
+    ]
+   },
+   {
+    "label": "Mise en place (clockwise, in order of use)",
+    "items": [
+     "Lime ½",
+     "Dark rum 60 ml (2 oz)",
+     "Ginger beer 180 ml (6 oz), cold",
+     "Ice"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "label": "Build",
+    "text": "Squeeze the lime half into the glass; add the rum, then the ginger beer."
+   },
+   {
+    "label": "Ice",
+    "text": "Fill the glass with ice."
+   },
+   {
+    "label": "Garnish",
+    "text": "Drop in the squeezed lime husk."
+   }
+  ],
+  "notes": [
+   "Same build with cola: Cuba Libre (173). With fresh ginger: Dark 'n' Stormy (Fresh Ginger) (174)."
+  ],
+  "category": "Drink",
+  "yield": "Makes 1 drink",
+  "active": "2 min Active",
+  "total": "2 min Total",
+  "household": false,
+  "source": "Cocktail class",
+  "image": "thumbs/172.jpg"
+ },
+ {
+  "number": 173,
+  "title": "Cuba Libre",
+  "meta": "Drink · Makes 1 drink | 2 min Active | 2 min Total",
+  "tools": [
+   "Tall glass, jigger"
+  ],
+  "mise": [
+   "Lime ½",
+   "Rum 60 ml (2 oz; dark preferred)",
+   "Coca-Cola 180 ml (6 oz), cold",
+   "Ice"
+  ],
+  "ingredient_groups": [
+   {
+    "label": "Tools",
+    "items": [
+     "Tall glass, jigger"
+    ]
+   },
+   {
+    "label": "Mise en place (clockwise, in order of use)",
+    "items": [
+     "Lime ½",
+     "Rum 60 ml (2 oz; dark preferred)",
+     "Coca-Cola 180 ml (6 oz), cold",
+     "Ice"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "label": "Build",
+    "text": "Squeeze the lime half into the glass; add the rum, then the cola."
+   },
+   {
+    "label": "Ice",
+    "text": "Fill the glass with ice."
+   },
+   {
+    "label": "Garnish",
+    "text": "Drop in the squeezed lime husk."
+   }
+  ],
+  "notes": [
+   "Same build with ginger beer: Dark 'n' Stormy (172)."
+  ],
+  "category": "Drink",
+  "yield": "Makes 1 drink",
+  "active": "2 min Active",
+  "total": "2 min Total",
+  "household": false,
+  "source": "Cocktail class",
+  "image": "thumbs/173.jpg"
+ },
+ {
+  "number": 174,
+  "title": "Dark 'n' Stormy (Fresh Ginger)",
+  "meta": "Drink · Makes 1 drink | 5 min Active | 5 min Total",
+  "tools": [
+   "Shaker tins, muddler, jigger, Hawthorne strainer, fine strainer, citrus press, board, knife, spoon, tall glass"
+  ],
+  "mise": [
+   "Fresh ginger 2.5 cm (1 inch, about 10 g): peel with the spoon, chop",
+   "Lime 1: halve, juice 30 ml (1 oz); keep a husk",
+   "Rich simple syrup 15 ml (½ oz; see Notes)",
+   "Dark rum 60 ml (2 oz)",
+   "Ice; soda water to top; Angostura bitters (optional)"
+  ],
+  "ingredient_groups": [
+   {
+    "label": "Tools",
+    "items": [
+     "Shaker tins, muddler, jigger, Hawthorne strainer, fine strainer, citrus press, board, knife, spoon, tall glass"
+    ]
+   },
+   {
+    "label": "Mise en place (clockwise, in order of use)",
+    "items": [
+     "Fresh ginger 2.5 cm (1 inch, about 10 g): peel with the spoon, chop",
+     "Lime 1: halve, juice 30 ml (1 oz); keep a husk",
+     "Rich simple syrup 15 ml (½ oz; see Notes)",
+     "Dark rum 60 ml (2 oz)",
+     "Ice; soda water to top; Angostura bitters (optional)"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "label": "Muddle",
+    "text": "Ginger in the small tin; muddle hard 15 sec."
+   },
+   {
+    "label": "Build",
+    "text": "Lime juice, syrup and rum into the tin."
+   },
+   {
+    "label": "Shake",
+    "text": "Fill with ice; shake hard 12 sec."
+   },
+   {
+    "label": "Strain",
+    "text": "Fine strain (Hawthorne + fine strainer) into the tall glass over fresh ice."
+   },
+   {
+    "label": "Top",
+    "text": "Soda to the top."
+   },
+   {
+    "label": "Garnish",
+    "text": "Lime husk; a dash of bitters if you like."
+   }
+  ],
+  "notes": [
+   "Rich simple syrup: 100 g sugar + 50 ml hot water, stirred until clear. Keeps 1 month in the fridge."
+  ],
+  "category": "Drink",
+  "yield": "Makes 1 drink",
+  "active": "5 min Active",
+  "total": "5 min Total",
+  "household": false,
+  "source": "Cocktail class",
+  "image": "thumbs/174.jpg"
+ },
+ {
+  "number": 175,
+  "title": "Old Cuban",
+  "meta": "Drink · Makes 1 drink | 3 min Active | 18 min Total (frozen glass)",
+  "tools": [
+   "Shaker tins, jigger, Hawthorne strainer, fine strainer, citrus press, coupe glass"
+  ],
+  "mise": [
+   "Coupe glass: into the freezer",
+   "Lime 1: halve, juice 22 ml (¾ oz)",
+   "Caster sugar 8 g (2 tsp)",
+   "Mint 7 leaves (or strawberries 3: hull, halve), plus 1 to garnish",
+   "Rum 45 ml (1½ oz)",
+   "Ice; sparkling wine 60 ml (2 oz), cold"
+  ],
+  "ingredient_groups": [
+   {
+    "label": "Tools",
+    "items": [
+     "Shaker tins, jigger, Hawthorne strainer, fine strainer, citrus press, coupe glass"
+    ]
+   },
+   {
+    "label": "Mise en place (clockwise, in order of use)",
+    "items": [
+     "Coupe glass: into the freezer",
+     "Lime 1: halve, juice 22 ml (¾ oz)",
+     "Caster sugar 8 g (2 tsp)",
+     "Mint 7 leaves (or strawberries 3: hull, halve), plus 1 to garnish",
+     "Rum 45 ml (1½ oz)",
+     "Ice; sparkling wine 60 ml (2 oz), cold"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "label": "Chill",
+    "text": "Coupe in the freezer 15 min."
+   },
+   {
+    "label": "Build",
+    "text": "Lime juice, sugar, mint (or strawberries) and rum in the small tin."
+   },
+   {
+    "label": "Shake",
+    "text": "Fill with ice; shake hard 12 sec."
+   },
+   {
+    "label": "Strain",
+    "text": "Fine strain (Hawthorne + fine strainer) into the frozen coupe."
+   },
+   {
+    "label": "Top",
+    "text": "Sparkling wine."
+   },
+   {
+    "label": "Garnish",
+    "text": "A mint leaf or half a strawberry."
+   }
+  ],
+  "notes": [
+   "Fine straining keeps mint bits and strawberry seeds out of the glass."
+  ],
+  "category": "Drink",
+  "yield": "Makes 1 drink",
+  "active": "3 min Active",
+  "total": "18 min Total (frozen glass)",
+  "household": false,
+  "source": "Cocktail class",
+  "image": "thumbs/175.jpg"
  }
 ]

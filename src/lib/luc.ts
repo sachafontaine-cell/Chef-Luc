@@ -131,7 +131,7 @@ export function parsePrep(raw: unknown): string[] {
 
 // ---- New recipe: Luc turns pasted text or photos into a Chef Luc card (one call, plus one per correction).
 
-export const CATEGORIES = ['Main', 'Main (vegetarian)', 'Side', 'Soup', 'Dessert', 'Breakfast', 'Sauce', 'Dip', 'Batch', 'Basic'] as const
+export const CATEGORIES = ['Main', 'Main (vegetarian)', 'Side', 'Soup', 'Dessert', 'Breakfast', 'Sauce', 'Dip', 'Batch', 'Basic', 'Drink'] as const
 // The Control Center's own lists (its Recettes sheet), so a new main dish can be voted for and filtered.
 export const PROTEINS = ['Poulet', 'Bœuf', 'Porc', 'Agneau', 'Dinde', 'Poisson', 'Sans viande', 'Autre'] as const
 export const CUISINES = ['Libanais', 'Méditerranéen', 'Français', 'Italien', 'Américain', 'Mexicain', 'Latino', 'Asiatique', 'Indien'] as const
