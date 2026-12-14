@@ -6,7 +6,7 @@ import raw from '../data/recipes.json'
 import { createStore } from './store'
 
 /** The version of the built-in copy (src/data/recipes.json). */
-export const BUNDLED_VERSION = 16
+export const BUNDLED_VERSION = 17
 
 export interface Step { label: string; text: string }
 export interface Recipe {
@@ -35,14 +35,14 @@ export interface Recipe {
   search: string
 }
 
-export type Group = 'main' | 'side' | 'soup' | 'dessert' | 'breakfast' | 'basics' | 'batch' | 'household'
+export type Group = 'main' | 'side' | 'soup' | 'dessert' | 'breakfast' | 'basics' | 'batch' | 'drinks' | 'household'
 export const GROUPS: [Group, string][] = [
   ['main', 'Plats'], ['side', 'Accompagnements'], ['soup', 'Soupes'], ['dessert', 'Desserts'],
-  ['breakfast', 'Petit-déjeuner'], ['basics', 'Sauces et bases'], ['batch', 'En lot'], ['household', 'Maison'],
+  ['breakfast', 'Petit-déjeuner'], ['basics', 'Sauces et bases'], ['batch', 'En lot'], ['drinks', 'Boissons'], ['household', 'Maison'],
 ]
 const groupOf = (c: string): Group =>
   /^main/i.test(c) ? 'main' : /^side/i.test(c) ? 'side' : /^soup/i.test(c) ? 'soup' : /^dessert/i.test(c) ? 'dessert'
-  : /^breakfast/i.test(c) ? 'breakfast' : /^batch/i.test(c) ? 'batch' : /^household/i.test(c) ? 'household' : 'basics'
+  : /^breakfast/i.test(c) ? 'breakfast' : /^batch/i.test(c) ? 'batch' : /^drink/i.test(c) ? 'drinks' : /^household/i.test(c) ? 'household' : 'basics'
 
 /** Same folding as the Control Center, so a dish name matches in both apps. */
 export const fold = (t: string) => String(t).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()

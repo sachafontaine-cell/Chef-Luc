@@ -1,7 +1,11 @@
 {
   "name": "chef-luc",
   "private": true,
+<<<<<<< HEAD
   "version": "1.4.0",
+=======
+  "version": "1.3.0",
+>>>>>>> origin/ccr-2aa431b2-f19rgg
   "type": "module",
   "scripts": {
     "dev": "vite",

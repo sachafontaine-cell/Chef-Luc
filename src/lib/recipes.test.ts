@@ -4,7 +4,7 @@ import { proteins, toFacets } from './family'
 
 describe('the recipe library', () => {
   it('loads every card with steps and a photo', () => {
-    expect(RECIPES.length).toBe(169)
+    expect(RECIPES.length).toBe(175)
     for (const r of RECIPES) {
       expect(r.title, `recipe ${r.number}`).toBeTruthy()
       expect(r.steps.length, `recipe ${r.number}`).toBeGreaterThan(0)
@@ -71,5 +71,14 @@ describe('searching', () => {
   it('survives odd answers from the Control Center', () => {
     expect(toFacets(undefined)).toEqual({})
     expect(toFacets(['Tacos', null, { prot: 'x' }])).toEqual({})
+  })
+})
+
+describe('cocktails', () => {
+  it('are drinks, one glass each, scaled by a plain multiplier', () => {
+    const d = RECIPES.filter((r) => r.category === 'Drink')
+    expect(d.map((r) => r.title)).toEqual(['Daiquiri', 'Mojito', "Dark 'n' Stormy", 'Cuba Libre', "Dark 'n' Stormy (Fresh Ginger)", 'Old Cuban'])
+    expect(d.every((r) => r.group === 'drinks' && r.yield === 'Makes 1 drink')).toBe(true)
+    expect(search(RECIPES, { ...emptyQuery(), groups: ['drinks'] }).length).toBe(6)
   })
 })
