@@ -44,6 +44,7 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
           {r.mise.length > 0 && <section><h2 class="label">{r.miseLabel}</h2><ol class="lines">{r.mise.map((m) => <li>{scaleText(m, f, 'ingredient')}</li>)}</ol></section>}
           <section><h2 class="label">Étapes</h2><ol class="lines">{r.steps.map((st) => <li><b>{st.label}.</b> {scaleText(st.text, f, 'step')}</li>)}</ol></section>
           {r.notes.length > 0 && <section><h2 class="label">Notes</h2>{r.notes.map((n) => <p class="text">{n}</p>)}</section>}
+          {r.doc && <a class="fact fact-btn press" href={r.doc} target="_blank" rel="noopener"><Icon.book /><span class="grow"><b>Fiche 4×6</b><br /><span class="muted">Modifier ou imprimer dans Google Docs</span></span><span class="link">Ouvrir</span></a>}
         </div>
       </div>
       <div class="actionbar">

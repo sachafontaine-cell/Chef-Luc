@@ -82,7 +82,8 @@
   "total": "30 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/001.jpg"
+  "image": "thumbs/001.jpg",
+  "doc": "https://docs.google.com/document/d/1Si_mAmTbPipiGcX0h9KIbU-XLd1ObFXSYvPaAOP7E14/edit"
  },
  {
   "number": 2,
@@ -169,7 +170,8 @@
   "total": "50 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/002.jpg"
+  "image": "thumbs/002.jpg",
+  "doc": "https://docs.google.com/document/d/1VQbqUDuCoybyXDdFZnXZrWped7DT7uaYXFOAZmGiD1A/edit"
  },
  {
   "number": 3,
@@ -232,7 +234,8 @@
   "total": "2 hr 20 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/003.jpg"
+  "image": "thumbs/003.jpg",
+  "doc": "https://docs.google.com/document/d/1zfATui4VZrsUq5YzO-lCAAP8SY0Cfa0hwI9YQV5A-jA/edit"
  },
  {
   "number": 4,
@@ -291,7 +294,8 @@
   "total": "10 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/004.jpg"
+  "image": "thumbs/004.jpg",
+  "doc": "https://docs.google.com/document/d/17mfwqfrnYrFwwQI3ZDrUvFNJipUckzHDrw64Vntniew/edit"
  },
  {
   "number": 5,
@@ -356,7 +360,8 @@
   "total": "45 min Total (+ 4 hr dry-brine)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/005.jpg"
+  "image": "thumbs/005.jpg",
+  "doc": "https://docs.google.com/document/d/1wp7Bu-GOAajPFSt839hA6UGL6QROW6oNUwS20PqKYtA/edit"
  },
  {
   "number": 6,
@@ -423,7 +428,8 @@
   "total": "20 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/006.jpg"
+  "image": "thumbs/006.jpg",
+  "doc": "https://docs.google.com/document/d/1_oXWH59IwFXHYeUXFKsuM6GM9Saa2Ozkfe2Koelbokc/edit"
  },
  {
   "number": 7,
@@ -480,7 +486,8 @@
   "total": "35 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/007.jpg"
+  "image": "thumbs/007.jpg",
+  "doc": "https://docs.google.com/document/d/1GeLffvucQ0RWReJB2QvYaHIrsANAutDynKgNSBANiOw/edit"
  },
  {
   "number": 8,
@@ -545,7 +552,8 @@
   "total": "2 hr 20 min Total (mostly sous vide)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/008.jpg"
+  "image": "thumbs/008.jpg",
+  "doc": "https://docs.google.com/document/d/1Y6DvSD1Ds54iZ504ohbgqPrefMIinAr2ZRHK52j5OT8/edit"
  },
  {
   "number": 9,
@@ -598,7 +606,8 @@
   "total": "20 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/009.jpg"
+  "image": "thumbs/009.jpg",
+  "doc": "https://docs.google.com/document/d/16PPbDIdyPI9BlqLYjy5qvmnHGdiTdakpOJX0SBug1CE/edit"
  },
  {
   "number": 10,
@@ -659,7 +668,8 @@
   "total": "60 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/010.jpg"
+  "image": "thumbs/010.jpg",
+  "doc": "https://docs.google.com/document/d/18zyK7vzy6UVAzX_jojhUcJMBqX4q8g-TUVjMyQdwzao/edit"
  },
  {
   "number": 11,
@@ -724,7 +734,8 @@
   "total": "45 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/011.jpg"
+  "image": "thumbs/011.jpg",
+  "doc": "https://docs.google.com/document/d/19uNpioBX28Ughoawzx7d1BSNW6L3BUE7w0xxLp9Luog/edit"
  },
  {
   "number": 12,
@@ -785,7 +796,8 @@
   "total": "45 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/012.jpg"
+  "image": "thumbs/012.jpg",
+  "doc": "https://docs.google.com/document/d/1Lp6Y8jOm0ZOVug3MygeUw9XvQW8i2jn_PWcoXZErbzw/edit"
  },
  {
   "number": 13,
@@ -853,7 +865,8 @@
   "household": false,
   "source": "Recipes v3",
   "image": "thumbs/013.jpg",
-  "image_note": "stand-in photo from recipe 028"
+  "image_note": "stand-in photo from recipe 028",
+  "doc": "https://docs.google.com/document/d/1_rBbs8bKwnipReHQsRotxErOYNUzud_y8EapQlpGbCQ/edit"
  },
  {
   "number": 14,
@@ -914,7 +927,8 @@
   "total": "25 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/014.jpg"
+  "image": "thumbs/014.jpg",
+  "doc": "https://docs.google.com/document/d/1n5zcLjsWIBHurkH27EEXw2vWm9JSxEdDCdIgekJjx7E/edit"
  },
  {
   "number": 15,
@@ -967,7 +981,8 @@
   "total": "10 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/015.jpg"
+  "image": "thumbs/015.jpg",
+  "doc": "https://docs.google.com/document/d/1u9X5CSEKMp-9lpyyyNznbo1jihCJvZte2p5z5V-gZIA/edit"
  },
  {
   "number": 16,
@@ -1020,7 +1035,8 @@
   "total": "8 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/016.jpg"
+  "image": "thumbs/016.jpg",
+  "doc": "https://docs.google.com/document/d/1W8KToZT0t6RmiOZJfWp6JT1ulEnTirw9GLJz8rFiqoM/edit"
  },
  {
   "number": 17,
@@ -1097,7 +1113,8 @@
   "total": "1 hr 45 min Total (Instant Pot)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/017.jpg"
+  "image": "thumbs/017.jpg",
+  "doc": "https://docs.google.com/document/d/16IN9pjr76fFRJL_Qi2pM-JkcBdMU1sZtGnTOeT1JySE/edit"
  },
  {
   "number": 18,
@@ -1176,7 +1193,8 @@
   "total": "50 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/018.jpg"
+  "image": "thumbs/018.jpg",
+  "doc": "https://docs.google.com/document/d/1IklSMA8f1PPUeq-_SfEQj0Y5hPZRa1qbM39EYD0y54Y/edit"
  },
  {
   "number": 19,
@@ -1243,7 +1261,8 @@
   "total": "50 min Total (rice)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/019.jpg"
+  "image": "thumbs/019.jpg",
+  "doc": "https://docs.google.com/document/d/1KR25flU_jo2ymACvYdINoMRQ5fLRRlS0U5iLzYk0vI8/edit"
  },
  {
   "number": 20,
@@ -1314,7 +1333,8 @@
   "total": "50 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/020.jpg"
+  "image": "thumbs/020.jpg",
+  "doc": "https://docs.google.com/document/d/1Gntwu-uLxWDWccyW8tkyYP-OZWmwrql6AFwBdI4iX7A/edit"
  },
  {
   "number": 21,
@@ -1387,7 +1407,8 @@
   "total": "3 hr 15 min Total (chilled)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/021.jpg"
+  "image": "thumbs/021.jpg",
+  "doc": "https://docs.google.com/document/d/1C1ttiS0tQupvcaP22BdZot7kPbx_Yo3XL3_htO0aW1s/edit"
  },
  {
   "number": 22,
@@ -1462,7 +1483,8 @@
   "total": "40 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/022.jpg"
+  "image": "thumbs/022.jpg",
+  "doc": "https://docs.google.com/document/d/1b7HdtWRDNrr7YK3HfpAgxeuHZJkBLk_il4WEl6ky_IY/edit"
  },
  {
   "number": 23,
@@ -1553,7 +1575,8 @@
   "total": "1 hr 40 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/023.jpg"
+  "image": "thumbs/023.jpg",
+  "doc": "https://docs.google.com/document/d/1I2t83WvrsVuqBDoboPRbyaMdyamUkp5XsLifeyj40IU/edit"
  },
  {
   "number": 24,
@@ -1626,7 +1649,8 @@
   "total": "13 hr Total (marinade)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/024.jpg"
+  "image": "thumbs/024.jpg",
+  "doc": "https://docs.google.com/document/d/16Q23f3KMCORnrNISOV8cdl-89BjBAgHStufqdda8alM/edit"
  },
  {
   "number": 25,
@@ -1687,7 +1711,8 @@
   "total": "35 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/025.jpg"
+  "image": "thumbs/025.jpg",
+  "doc": "https://docs.google.com/document/d/1gIDQyew6SR3fXJlyf22p-ZI3SRFLv1tZ9EhbTQpFQYo/edit"
  },
  {
   "number": 26,
@@ -1760,7 +1785,8 @@
   "total": "20 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/026.jpg"
+  "image": "thumbs/026.jpg",
+  "doc": "https://docs.google.com/document/d/1-blwmprwLs7RMJl27Nb6aEyBMbLlOT5Q4m5XH-rwpXg/edit"
  },
  {
   "number": 27,
@@ -1825,7 +1851,8 @@
   "total": "2 hr 45 min Total (marinade)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/027.jpg"
+  "image": "thumbs/027.jpg",
+  "doc": "https://docs.google.com/document/d/1d2xqHlNjD1PIOlogw27YVK0WOisH_RFuUY0C_DC2-dY/edit"
  },
  {
   "number": 28,
@@ -1890,7 +1917,8 @@
   "total": "3 hr 20 min Total (marinade)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/028.jpg"
+  "image": "thumbs/028.jpg",
+  "doc": "https://docs.google.com/document/d/1nQHxPCmW67ExiV1hNC0rtfxR5a2DCk4WPS0e3B4eIEY/edit"
  },
  {
   "number": 29,
@@ -1967,7 +1995,8 @@
   "total": "1 hr 5 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/029.jpg"
+  "image": "thumbs/029.jpg",
+  "doc": "https://docs.google.com/document/d/1m2xgiulqX07GgeHw6rFWyvxkk0064U17dqNbm3l-j10/edit"
  },
  {
   "number": 30,
@@ -2040,7 +2069,8 @@
   "total": "45 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/030.jpg"
+  "image": "thumbs/030.jpg",
+  "doc": "https://docs.google.com/document/d/1_TiBpYBMg_hAOMnbOWelxXg6Lk7bikymLGM1rryNVvk/edit"
  },
  {
   "number": 31,
@@ -2113,7 +2143,8 @@
   "total": "25 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/031.jpg"
+  "image": "thumbs/031.jpg",
+  "doc": "https://docs.google.com/document/d/1TItAbBeVuhajIE0rQQoRE30kj3dX9EkAB80lJjUYBQc/edit"
  },
  {
   "number": 32,
@@ -2166,7 +2197,8 @@
   "total": "40 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/032.jpg"
+  "image": "thumbs/032.jpg",
+  "doc": "https://docs.google.com/document/d/1jD4SFlB2q3j4KW-lVql8VRs5bmOS8DBgzU3Fipk2TiE/edit"
  },
  {
   "number": 33,
@@ -2219,7 +2251,8 @@
   "total": "15 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/033.jpg"
+  "image": "thumbs/033.jpg",
+  "doc": "https://docs.google.com/document/d/1d_-0Sr_MOdLkKqHi6Db8xroIr6o7NbU5zOAvPk9W3l0/edit"
  },
  {
   "number": 34,
@@ -2286,7 +2319,8 @@
   "total": "40 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/034.jpg"
+  "image": "thumbs/034.jpg",
+  "doc": "https://docs.google.com/document/d/1a-knNdMnj0dj-AEOZxTi9e06iwmNrCMUo8biMh7Iz_I/edit"
  },
  {
   "number": 35,
@@ -2359,7 +2393,8 @@
   "total": "50 min Total (rice)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/035.jpg"
+  "image": "thumbs/035.jpg",
+  "doc": "https://docs.google.com/document/d/1rvkqeaXEiBibLaJeHm9dnRMlnipD4YinK3vSot8dIx0/edit"
  },
  {
   "number": 36,
@@ -2424,7 +2459,8 @@
   "total": "45 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/036.jpg"
+  "image": "thumbs/036.jpg",
+  "doc": "https://docs.google.com/document/d/135nDc0PEr2FE6AmrCtEU25iHFLSR4t2uadirJRqj6GM/edit"
  },
  {
   "number": 37,
@@ -2501,7 +2537,8 @@
   "total": "50 min Total (rice)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/037.jpg"
+  "image": "thumbs/037.jpg",
+  "doc": "https://docs.google.com/document/d/1tUaOQhR9a9GxZtdMZW6_Slkb9aeQXNYBT2WN1Q9FJPQ/edit"
  },
  {
   "number": 38,
@@ -2563,7 +2600,8 @@
   "household": false,
   "source": "Recipes v3",
   "image": "thumbs/038.jpg",
-  "image_note": "stand-in photo from recipe 034"
+  "image_note": "stand-in photo from recipe 034",
+  "doc": "https://docs.google.com/document/d/1MSMApOrd_Xd5qlsq2TvTA7UmUz9hUBex8C1YXGpZ0cU/edit"
  },
  {
   "number": 39,
@@ -2640,7 +2678,8 @@
   "total": "1 hr 10 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/039.jpg"
+  "image": "thumbs/039.jpg",
+  "doc": "https://docs.google.com/document/d/1g4vJj6eDIXlc3OSgAXmHJ1-2ySltGtm8cRx-ijBAiO4/edit"
  },
  {
   "number": 40,
@@ -2717,7 +2756,8 @@
   "total": "1 hr 15 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/040.jpg"
+  "image": "thumbs/040.jpg",
+  "doc": "https://docs.google.com/document/d/1jKEu0Cd8ZT4FyM1aDkHS4Ozj9eb0gO3LirN_5DfnQOg/edit"
  },
  {
   "number": 41,
@@ -2792,7 +2832,8 @@
   "total": "30 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/041.jpg"
+  "image": "thumbs/041.jpg",
+  "doc": "https://docs.google.com/document/d/1EcN_32osi3gA0zbu8XBOHZrdnNuNxpbNf8HXYX65TBs/edit"
  },
  {
   "number": 42,
@@ -2865,7 +2906,8 @@
   "total": "Day before + 1 hr 30 min",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/042.jpg"
+  "image": "thumbs/042.jpg",
+  "doc": "https://docs.google.com/document/d/1bZ6NpcxpmU3Mi8AgYAt1H7m4EPQZ50w9WN6wczMWR5I/edit"
  },
  {
   "number": 43,
@@ -2930,7 +2972,8 @@
   "total": "25 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/043.jpg"
+  "image": "thumbs/043.jpg",
+  "doc": "https://docs.google.com/document/d/1WKyS7zSbD-6HRbkBvNz3VYIWRMkyI7XWIKZyOqImPSY/edit"
  },
  {
   "number": 44,
@@ -3003,7 +3046,8 @@
   "total": "40 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/044.jpg"
+  "image": "thumbs/044.jpg",
+  "doc": "https://docs.google.com/document/d/1c75oeqlVeguCPb7qlZ50bSzoxOy-PMMKS8Ie4Stt_zc/edit"
  },
  {
   "number": 45,
@@ -3082,7 +3126,8 @@
   "total": "4 hr 50 min Total (marinade)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/045.jpg"
+  "image": "thumbs/045.jpg",
+  "doc": "https://docs.google.com/document/d/1b_ksVURfmBx1JiZ-jSTvXKaQcixeYyo8dETWqRNWN3c/edit"
  },
  {
   "number": 46,
@@ -3141,7 +3186,8 @@
   "total": "40 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/046.jpg"
+  "image": "thumbs/046.jpg",
+  "doc": "https://docs.google.com/document/d/15z-1TItEyspsPw5wxIIce5Sj8W7SdK8nEV6juMuCPAM/edit"
  },
  {
   "number": 47,
@@ -3198,7 +3244,8 @@
   "total": "9 hr 15 min Total (marinade)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/047.jpg"
+  "image": "thumbs/047.jpg",
+  "doc": "https://docs.google.com/document/d/1II_jdAH5tMdDZcghUhWe3MP1zZkSTlM4LMWNM2fWO40/edit"
  },
  {
   "number": 48,
@@ -3259,7 +3306,8 @@
   "total": "20 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/048.jpg"
+  "image": "thumbs/048.jpg",
+  "doc": "https://docs.google.com/document/d/1RhDmyJDyW03LjdMLkVLlaNDR2-39Eg0FoUoaP8d3Mqc/edit"
  },
  {
   "number": 49,
@@ -3330,7 +3378,8 @@
   "total": "30 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/049.jpg"
+  "image": "thumbs/049.jpg",
+  "doc": "https://docs.google.com/document/d/1AVRTzbJ81gKSo-lDBuQqk0zfOnYmfzQHJqvnUOTXlPY/edit"
  },
  {
   "number": 50,
@@ -3389,7 +3438,8 @@
   "total": "20 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/050.jpg"
+  "image": "thumbs/050.jpg",
+  "doc": "https://docs.google.com/document/d/1kBGz1r4A95AeLLENiSraHcrjDcZW6ZmA5HEPgaWqPrM/edit"
  },
  {
   "number": 51,
@@ -3454,7 +3504,8 @@
   "total": "25 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/051.jpg"
+  "image": "thumbs/051.jpg",
+  "doc": "https://docs.google.com/document/d/1gmfMH78_Sq7E_dhbY6M_bsHfPfWO39I6LvryWYTMhZY/edit"
  },
  {
   "number": 52,
@@ -3519,7 +3570,8 @@
   "total": "40 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/052.jpg"
+  "image": "thumbs/052.jpg",
+  "doc": "https://docs.google.com/document/d/1ZvsOzq4BVBjiAac-yXfu0WZWc9sI-II_hjZe6IMrTQk/edit"
  },
  {
   "number": 53,
@@ -3592,7 +3644,8 @@
   "total": "45 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/053.jpg"
+  "image": "thumbs/053.jpg",
+  "doc": "https://docs.google.com/document/d/1ib4Y65QzNm28vNVK63bZe3nqCmr4gQu1BYRSaskR_3E/edit"
  },
  {
   "number": 54,
@@ -3663,7 +3716,8 @@
   "total": "40 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/054.jpg"
+  "image": "thumbs/054.jpg",
+  "doc": "https://docs.google.com/document/d/1jV9gm_qVr3wvliyK09tzB8zmYUd-_fh5qhtsz6H-E7g/edit"
  },
  {
   "number": 55,
@@ -3732,7 +3786,8 @@
   "total": "30 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/055.jpg"
+  "image": "thumbs/055.jpg",
+  "doc": "https://docs.google.com/document/d/1AZBygRcouKr1bJWrYGoRL5WFbG9t2zk9chdrUY9fsLs/edit"
  },
  {
   "number": 56,
@@ -3793,7 +3848,8 @@
   "total": "15 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/056.jpg"
+  "image": "thumbs/056.jpg",
+  "doc": "https://docs.google.com/document/d/1wPeEIwtNazg57aSH8yoU2OUFvSMglU757-E3fbGVI9E/edit"
  },
  {
   "number": 57,
@@ -3864,7 +3920,8 @@
   "total": "35 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/057.jpg"
+  "image": "thumbs/057.jpg",
+  "doc": "https://docs.google.com/document/d/1ZYFku-Ljez-HNxpVwPUQ_0wmMvbapZeWg6xtlx-fch4/edit"
  },
  {
   "number": 58,
@@ -3941,7 +3998,8 @@
   "total": "Overnight + 40 min",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/058.jpg"
+  "image": "thumbs/058.jpg",
+  "doc": "https://docs.google.com/document/d/1NzQYudlmQa0BzspyYndnhlWeaB8CqHApAe29ZhFppvo/edit"
  },
  {
   "number": 59,
@@ -4004,7 +4062,8 @@
   "total": "4 hr 30 min Total (chill)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/059.jpg"
+  "image": "thumbs/059.jpg",
+  "doc": "https://docs.google.com/document/d/1dSaU_S6DCAec4P15D6t3wPMvR0oPj7MWqQ8OQNJ3U_w/edit"
  },
  {
   "number": 60,
@@ -4071,7 +4130,8 @@
   "total": "34 hr Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/060.jpg"
+  "image": "thumbs/060.jpg",
+  "doc": "https://docs.google.com/document/d/1OdKDcnO2S-fr-6W3lvjqLVJOp4D7mQA02388YvovydE/edit"
  },
  {
   "number": 61,
@@ -4136,7 +4196,8 @@
   "total": "25 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/061.jpg"
+  "image": "thumbs/061.jpg",
+  "doc": "https://docs.google.com/document/d/1NQTG5n39X2oFsbK2hUqlcAu9R6VBMkqtTcYdqt06ztI/edit"
  },
  {
   "number": 62,
@@ -4189,7 +4250,8 @@
   "total": "20 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/062.jpg"
+  "image": "thumbs/062.jpg",
+  "doc": "https://docs.google.com/document/d/1goQbgOCrnyLqWLl4Pn85Xc2aexGEIB9cPTihuiykYMU/edit"
  },
  {
   "number": 63,
@@ -4254,7 +4316,8 @@
   "total": "1 hr 5 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/063.jpg"
+  "image": "thumbs/063.jpg",
+  "doc": "https://docs.google.com/document/d/1YkG4rrAx-SZEPm3yZhlBZSU6gnoke1UG0YX7ITc3GSA/edit"
  },
  {
   "number": 64,
@@ -4327,7 +4390,8 @@
   "total": "40 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/064.jpg"
+  "image": "thumbs/064.jpg",
+  "doc": "https://docs.google.com/document/d/1bfOpQ3fxAD-yKC3WARx1IuRim94GFPafOH_DNKinhds/edit"
  },
  {
   "number": 65,
@@ -4388,7 +4452,8 @@
   "total": "35 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/065.jpg"
+  "image": "thumbs/065.jpg",
+  "doc": "https://docs.google.com/document/d/1s0hvvDgDA4GRFrbcGvIeBw1XBTcdIXeI2ko0V3HQIUI/edit"
  },
  {
   "number": 66,
@@ -4453,7 +4518,8 @@
   "total": "25 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/066.jpg"
+  "image": "thumbs/066.jpg",
+  "doc": "https://docs.google.com/document/d/1tXgeuMIW5j_kXVDRzPei959Cqeu0cyYNrB16i6Pvzw0/edit"
  },
  {
   "number": 67,
@@ -4502,7 +4568,8 @@
   "total": "24 hr Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/067.jpg"
+  "image": "thumbs/067.jpg",
+  "doc": "https://docs.google.com/document/d/1uSNbJunvgUMtvw5efaj9gvj8Gi0zMrJPO_Tpln0eUUo/edit"
  },
  {
   "number": 68,
@@ -4588,7 +4655,8 @@
   "household": false,
   "source": "Recipes v3",
   "image": "thumbs/068.jpg",
-  "image_note": "stand-in photo from recipe 108"
+  "image_note": "stand-in photo from recipe 108",
+  "doc": "https://docs.google.com/document/d/1L4vflOxl-p0N2lu3ilrXhpWazhKvK2FwqFJwCzetcgU/edit"
  },
  {
   "number": 69,
@@ -4655,7 +4723,8 @@
   "total": "30 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/069.jpg"
+  "image": "thumbs/069.jpg",
+  "doc": "https://docs.google.com/document/d/1SO0SgtBCpaQKr2XIgqa3WsDkaBMBk1oXzxb79ehV2is/edit"
  },
  {
   "number": 70,
@@ -4718,7 +4787,8 @@
   "total": "12 hr Total (marinade)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/070.jpg"
+  "image": "thumbs/070.jpg",
+  "doc": "https://docs.google.com/document/d/11JUg__qTw46WNT8ZboEuq7efG16sGl3Yk2a1OzDHNz4/edit"
  },
  {
   "number": 71,
@@ -4783,7 +4853,8 @@
   "total": "30 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/071.jpg"
+  "image": "thumbs/071.jpg",
+  "doc": "https://docs.google.com/document/d/10TXPdhtPOo_lVKTv4G90LPZGaQRIu5J2snqqlSjWHlM/edit"
  },
  {
   "number": 72,
@@ -4840,7 +4911,8 @@
   "total": "12 hr Total (set)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/072.jpg"
+  "image": "thumbs/072.jpg",
+  "doc": "https://docs.google.com/document/d/1ipDp-a-74wZ-V5woO8fP_ASZPOZF4Qd_C13Z2VxVqZI/edit"
  },
  {
   "number": 73,
@@ -4893,7 +4965,8 @@
   "total": "1 hr 15 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/073.jpg"
+  "image": "thumbs/073.jpg",
+  "doc": "https://docs.google.com/document/d/19xUlRo0ibyl_kMykcoZ10xe8EgsndDYihaTm8CFd27Y/edit"
  },
  {
   "number": 74,
@@ -4954,7 +5027,8 @@
   "total": "1 hr 40 min Total (marinade)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/074.jpg"
+  "image": "thumbs/074.jpg",
+  "doc": "https://docs.google.com/document/d/1z8w65MC1xV3Yo9v0jkJ9U2J6pbPNU9qVWYIg18gykBc/edit"
  },
  {
   "number": 75,
@@ -5011,7 +5085,8 @@
   "total": "20 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/075.jpg"
+  "image": "thumbs/075.jpg",
+  "doc": "https://docs.google.com/document/d/1IbGle4Nt45tmAvTQJRKLDVJwYn8YO8cKu3fRI-DW79g/edit"
  },
  {
   "number": 76,
@@ -5066,7 +5141,8 @@
   "total": "1 hr 25 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/076.jpg"
+  "image": "thumbs/076.jpg",
+  "doc": "https://docs.google.com/document/d/1Fdb0MW7LPotPsc7yvdw8TpeDlyI5ADrSMdsii15wKr8/edit"
  },
  {
   "number": 77,
@@ -5119,7 +5195,8 @@
   "total": "45 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/077.jpg"
+  "image": "thumbs/077.jpg",
+  "doc": "https://docs.google.com/document/d/116gXvcVsLjhPf8-zj6ISqLBSAEC-c5t0CLGv6_gu5Zw/edit"
  },
  {
   "number": 78,
@@ -5184,7 +5261,8 @@
   "total": "50 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/078.jpg"
+  "image": "thumbs/078.jpg",
+  "doc": "https://docs.google.com/document/d/100LaBWX4ky_sVjLdhA-4nk0JUOdvIT4tlZhJjUzjvr0/edit"
  },
  {
   "number": 79,
@@ -5241,7 +5319,8 @@
   "total": "40 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/079.jpg"
+  "image": "thumbs/079.jpg",
+  "doc": "https://docs.google.com/document/d/14id10sRi5kUM5SQLF865z6kEP2Qd-BqC52sBVL9VOzk/edit"
  },
  {
   "number": 80,
@@ -5310,7 +5389,8 @@
   "total": "40 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/080.jpg"
+  "image": "thumbs/080.jpg",
+  "doc": "https://docs.google.com/document/d/1dwO7nlIstrs1aadsvQ67tVEX01fS8ZEP6NKr9-3__eE/edit"
  },
  {
   "number": 81,
@@ -5381,7 +5461,8 @@
   "total": "50 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/081.jpg"
+  "image": "thumbs/081.jpg",
+  "doc": "https://docs.google.com/document/d/1tCa16YTJ76FtyJz49zGDFmGNVN3ALO-vjj6FHfReut0/edit"
  },
  {
   "number": 82,
@@ -5444,7 +5525,8 @@
   "total": "1 hr 15 min Total (+ cooling)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/082.jpg"
+  "image": "thumbs/082.jpg",
+  "doc": "https://docs.google.com/document/d/1DsV628RzvzkCt4Ac7hcTDQXvw0KDfB-opmijHW170vM/edit"
  },
  {
   "number": 83,
@@ -5505,7 +5587,8 @@
   "total": "40 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/083.jpg"
+  "image": "thumbs/083.jpg",
+  "doc": "https://docs.google.com/document/d/1YNiGrImGbg1-SbhmThjm2B7Z7bCH2_cEWtNYupmee80/edit"
  },
  {
   "number": 84,
@@ -5578,7 +5661,8 @@
   "total": "1 hr 10 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/084.jpg"
+  "image": "thumbs/084.jpg",
+  "doc": "https://docs.google.com/document/d/1rhZz0HZXuYWtI5K8lg6eHDQlK1x6ZkGnX_A4xbf3a0k/edit"
  },
  {
   "number": 85,
@@ -5637,7 +5721,8 @@
   "total": "25 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/085.jpg"
+  "image": "thumbs/085.jpg",
+  "doc": "https://docs.google.com/document/d/1pXH5Fu5CnjkA_FEEgld8RSA2B7i1K-WGhMunGoS3tXc/edit"
  },
  {
   "number": 86,
@@ -5704,7 +5789,8 @@
   "total": "50 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/086.jpg"
+  "image": "thumbs/086.jpg",
+  "doc": "https://docs.google.com/document/d/1vhCcc4HWXjUVld5GaOQfOm9oe7GxjmyEP3aJpEONWmE/edit"
  },
  {
   "number": 87,
@@ -5769,7 +5855,8 @@
   "total": "30 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/087.jpg"
+  "image": "thumbs/087.jpg",
+  "doc": "https://docs.google.com/document/d/1M6KAK8kkHwrJEuZ_vkOlAl8UVUFRuesxaBU7Tp5CWkQ/edit"
  },
  {
   "number": 88,
@@ -5846,7 +5933,8 @@
   "total": "1 hr Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/088.jpg"
+  "image": "thumbs/088.jpg",
+  "doc": "https://docs.google.com/document/d/1KlgCKa3pRweBOG9bGz6wsW4ONTSuqS1HfY3MrIcTlv8/edit"
  },
  {
   "number": 89,
@@ -5911,7 +5999,8 @@
   "total": "55 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/089.jpg"
+  "image": "thumbs/089.jpg",
+  "doc": "https://docs.google.com/document/d/16_qNcB0JEh8M3YSS3-7N3HYNBUs92214FowKA3Y0f7c/edit"
  },
  {
   "number": 90,
@@ -5976,7 +6065,8 @@
   "total": "15 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/090.jpg"
+  "image": "thumbs/090.jpg",
+  "doc": "https://docs.google.com/document/d/1VHeZJ0rhYxWcZ2124zl55pSXjgm1NpEhPOQebpxd0I8/edit"
  },
  {
   "number": 91,
@@ -6047,7 +6137,8 @@
   "total": "1 hr Total (+ optional dry-brine)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/091.jpg"
+  "image": "thumbs/091.jpg",
+  "doc": "https://docs.google.com/document/d/1BGym8tpr59X_J34PjbDpQuQU4bRKnDT48nbLcFskeaU/edit"
  },
  {
   "number": 92,
@@ -6118,7 +6209,8 @@
   "total": "50 min Total (rice)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/092.jpg"
+  "image": "thumbs/092.jpg",
+  "doc": "https://docs.google.com/document/d/1PbSBvuaa5En93lehYSIInSYAMfOUUUdBrAtlmYmLWVk/edit"
  },
  {
   "number": 93,
@@ -6199,7 +6291,8 @@
   "total": "50 min Total (rice)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/093.jpg"
+  "image": "thumbs/093.jpg",
+  "doc": "https://docs.google.com/document/d/1wyxFeSXaG01YHr18vN5B4HcdCKeILA9P0jz44Lz3sYY/edit"
  },
  {
   "number": 94,
@@ -6266,7 +6359,8 @@
   "total": "30 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/094.jpg"
+  "image": "thumbs/094.jpg",
+  "doc": "https://docs.google.com/document/d/1bunVdm9zvvpCjM__O8s9rV-UplkXgCI4e12YC7gmkPk/edit"
  },
  {
   "number": 95,
@@ -6337,7 +6431,8 @@
   "total": "50 min Total (rice)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/095.jpg"
+  "image": "thumbs/095.jpg",
+  "doc": "https://docs.google.com/document/d/1IASyVnX528tIn-amoEleaxTsG5k_q5blmb5vf3iaTgs/edit"
  },
  {
   "number": 96,
@@ -6404,7 +6499,8 @@
   "total": "1 hr 10 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/096.jpg"
+  "image": "thumbs/096.jpg",
+  "doc": "https://docs.google.com/document/d/185UvXrc3sGv8HoeYXQam3WTptKBpjnOnFYTcentuLC0/edit"
  },
  {
   "number": 97,
@@ -6479,7 +6575,8 @@
   "total": "50 min Total (rice)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/097.jpg"
+  "image": "thumbs/097.jpg",
+  "doc": "https://docs.google.com/document/d/1aaWXc_Ig6BHQ1ak3hMjS4G-F57mLICS3R_e8YsnD2ME/edit"
  },
  {
   "number": 98,
@@ -6552,7 +6649,8 @@
   "total": "3 hr 15 min Total (mostly oven)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/098.jpg"
+  "image": "thumbs/098.jpg",
+  "doc": "https://docs.google.com/document/d/1JiPQmP1rWMpHzPsum3NNNNjyLa01qJYaImoHnVbWzNM/edit"
  },
  {
   "number": 99,
@@ -6655,7 +6753,8 @@
   "total": "2 hr Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/099.jpg"
+  "image": "thumbs/099.jpg",
+  "doc": "https://docs.google.com/document/d/1olNf5xaDvYet5rndo631lqZ31t9O8-rIiWV2HRZ09jo/edit"
  },
  {
   "number": 100,
@@ -6720,7 +6819,8 @@
   "total": "1 hr 20 min Total + 4 hr chill",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/100.jpg"
+  "image": "thumbs/100.jpg",
+  "doc": "https://docs.google.com/document/d/1IWMrbdfzaG2LKOGv8pLVyF91K8hsVbVbJwWl8utwKnU/edit"
  },
  {
   "number": 101,
@@ -6791,7 +6891,8 @@
   "total": "45 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/101.jpg"
+  "image": "thumbs/101.jpg",
+  "doc": "https://docs.google.com/document/d/1YpYEhwSN6Wzl3sdnLquMLd3DpVtQfCWdv-ygSyrKgIg/edit"
  },
  {
   "number": 102,
@@ -6862,7 +6963,8 @@
   "total": "45 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/102.jpg"
+  "image": "thumbs/102.jpg",
+  "doc": "https://docs.google.com/document/d/1k-QzPgYI-7wVJCWEA3a5ww9EA6n0h4yU4sMNsvA5ggw/edit"
  },
  {
   "number": 103,
@@ -6925,7 +7027,8 @@
   "total": "1 hr Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/103.jpg"
+  "image": "thumbs/103.jpg",
+  "doc": "https://docs.google.com/document/d/1Sp56W_2aAH44KMqIGdltObtyNViE87UwemVjwwSAoR8/edit"
  },
  {
   "number": 104,
@@ -6974,7 +7077,8 @@
   "total": "1 hr 10 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/104.jpg"
+  "image": "thumbs/104.jpg",
+  "doc": "https://docs.google.com/document/d/1dXpuzWU-SX7TZbB8-s0oCoj0E72FJaFx3GytJHJrObg/edit"
  },
  {
   "number": 105,
@@ -7047,7 +7151,8 @@
   "total": "20 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/105.jpg"
+  "image": "thumbs/105.jpg",
+  "doc": "https://docs.google.com/document/d/1CzSpsX5MLQhjoblJUl2o8uwIStmmom91Km5jZhyimjc/edit"
  },
  {
   "number": 106,
@@ -7132,7 +7237,8 @@
   "total": "1 hr 55 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/106.jpg"
+  "image": "thumbs/106.jpg",
+  "doc": "https://docs.google.com/document/d/1ErckyrNuNzUuFFFw-KG3qM6gSvOdSaQwEh0dQC6OWlg/edit"
  },
  {
   "number": 107,
@@ -7205,7 +7311,8 @@
   "total": "2 hr 30 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/107.jpg"
+  "image": "thumbs/107.jpg",
+  "doc": "https://docs.google.com/document/d/14ziMWUUDYGIYhFFicSpaibOXCnJ9M0EMaFPz4kKzh7A/edit"
  },
  {
   "number": 108,
@@ -7262,7 +7369,8 @@
   "total": "1 hr Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/108.jpg"
+  "image": "thumbs/108.jpg",
+  "doc": "https://docs.google.com/document/d/1vkCJLIVdeUpN28E1FOVjOU1m0HBINhWc2jNRKysv8UY/edit"
  },
  {
   "number": 109,
@@ -7327,7 +7435,8 @@
   "total": "55 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/109.jpg"
+  "image": "thumbs/109.jpg",
+  "doc": "https://docs.google.com/document/d/1vaEqh6OsVKuGd0bB08EMtVhY8gT84CMoJE0RkAg9t3g/edit"
  },
  {
   "number": 110,
@@ -7402,7 +7511,8 @@
   "total": "1 hr 45 min Total (+ 24 hr dry-brine)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/110.jpg"
+  "image": "thumbs/110.jpg",
+  "doc": "https://docs.google.com/document/d/1BBoJ2pVQPLcR7cxdMF2CCHkbKumZKsNasf4jMljnqRU/edit"
  },
  {
   "number": 111,
@@ -7475,7 +7585,8 @@
   "total": "50 min Total (rice)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/111.jpg"
+  "image": "thumbs/111.jpg",
+  "doc": "https://docs.google.com/document/d/1YQnlKcVF6tRPWeVTbaKiUJS7PzlrMR3pFDjLsgrrUb8/edit"
  },
  {
   "number": 112,
@@ -7540,7 +7651,8 @@
   "total": "15 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/112.jpg"
+  "image": "thumbs/112.jpg",
+  "doc": "https://docs.google.com/document/d/1fg8DDK8rgBUSU4SYfggoRLe0_zEROhePH9_gpL7SiMs/edit"
  },
  {
   "number": 113,
@@ -7599,7 +7711,8 @@
   "total": "15 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/113.jpg"
+  "image": "thumbs/113.jpg",
+  "doc": "https://docs.google.com/document/d/1xeJ1QE4g7kCKgoaBUNZGM15icMOe2gP5hRosWL-MomI/edit"
  },
  {
   "number": 114,
@@ -7672,7 +7785,8 @@
   "total": "20 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/114.jpg"
+  "image": "thumbs/114.jpg",
+  "doc": "https://docs.google.com/document/d/15js1uMZr9pgPixa_AdrYNDfWR35-tfsEIlCzcnPEoiY/edit"
  },
  {
   "number": 115,
@@ -7731,7 +7845,8 @@
   "total": "25 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/115.jpg"
+  "image": "thumbs/115.jpg",
+  "doc": "https://docs.google.com/document/d/16BnTNhbFj745wvk5TSmOqG5hIqw6Ia32D8X8GmPpH-k/edit"
  },
  {
   "number": 116,
@@ -7800,7 +7915,8 @@
   "total": "50 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/116.jpg"
+  "image": "thumbs/116.jpg",
+  "doc": "https://docs.google.com/document/d/1qeI8Az9PuAuXZMiESHMngrtkDXWApgMqPGqoDj8q3FU/edit"
  },
  {
   "number": 117,
@@ -7873,7 +7989,8 @@
   "total": "35 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/117.jpg"
+  "image": "thumbs/117.jpg",
+  "doc": "https://docs.google.com/document/d/1TWMPdA3tvHrRXwm66P92G9Z4qh51SSmPvaCMXPrwEu4/edit"
  },
  {
   "number": 118,
@@ -7950,7 +8067,8 @@
   "total": "50 min Total (rice)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/118.jpg"
+  "image": "thumbs/118.jpg",
+  "doc": "https://docs.google.com/document/d/1p7yTI7D5GIx6x6_dgwzf6qqZMrPJ14-BJHZX0HqmT_0/edit"
  },
  {
   "number": 119,
@@ -8019,7 +8137,8 @@
   "total": "50 min Total (rice)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/119.jpg"
+  "image": "thumbs/119.jpg",
+  "doc": "https://docs.google.com/document/d/1OZBKCAg8N46wWPNeUlwK37D5_PilQLnKQJRJ98THfnY/edit"
  },
  {
   "number": 120,
@@ -8086,7 +8205,8 @@
   "total": "35 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/120.jpg"
+  "image": "thumbs/120.jpg",
+  "doc": "https://docs.google.com/document/d/1TplfpXPbSip2Xy3MBjqEagl3hSFMz2qkWUUO_MEfA4U/edit"
  },
  {
   "number": 121,
@@ -8155,7 +8275,8 @@
   "total": "28 hr Total (sous vide)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/121.jpg"
+  "image": "thumbs/121.jpg",
+  "doc": "https://docs.google.com/document/d/1ZtkNFYI8QWYmVQQ1g8iUN_rml6sM1kQUffMT_KY5GLQ/edit"
  },
  {
   "number": 122,
@@ -8236,7 +8357,8 @@
   "total": "4 hr 30 min Total (sous vide)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/122.jpg"
+  "image": "thumbs/122.jpg",
+  "doc": "https://docs.google.com/document/d/1nrkhx4WElfxa0xKyLl5jTbMReOhPNLXWFIqJE2UiZao/edit"
  },
  {
   "number": 123,
@@ -8301,7 +8423,8 @@
   "total": "35 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/123.jpg"
+  "image": "thumbs/123.jpg",
+  "doc": "https://docs.google.com/document/d/1awbmCDhpZiTUiYFK7PvRt92pWXt-3dDIibSAvvKcdNo/edit"
  },
  {
   "number": 124,
@@ -8362,7 +8485,8 @@
   "total": "28 hr Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/124.jpg"
+  "image": "thumbs/124.jpg",
+  "doc": "https://docs.google.com/document/d/1i2SScfydSnxqiX9Wfh6CF116Y-pPoP5qlwO3LoYj9tU/edit"
  },
  {
   "number": 125,
@@ -8429,7 +8553,8 @@
   "total": "1 hr 25 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/125.jpg"
+  "image": "thumbs/125.jpg",
+  "doc": "https://docs.google.com/document/d/1nH7v-QfrYW9tPVZ4DUsV7pYei4Fc4vFzcUFYG3qFaFw/edit"
  },
  {
   "number": 126,
@@ -8490,7 +8615,8 @@
   "total": "1 hr 25 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/126.jpg"
+  "image": "thumbs/126.jpg",
+  "doc": "https://docs.google.com/document/d/1d1JF2D-5zS0HUZDpjZTyzM0KYrS2LbClA8Dlvi7NCvM/edit"
  },
  {
   "number": 127,
@@ -8565,7 +8691,8 @@
   "total": "45 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/127.jpg"
+  "image": "thumbs/127.jpg",
+  "doc": "https://docs.google.com/document/d/1d69_GJ4dLBiDY25UBRuukuDnkq6DD9aQOsTmXw9cs8k/edit"
  },
  {
   "number": 128,
@@ -8638,7 +8765,8 @@
   "total": "2 hr 20 min Total (marinade)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/128.jpg"
+  "image": "thumbs/128.jpg",
+  "doc": "https://docs.google.com/document/d/1svS4EWGBULIowZGlL6IA9dHO6k__FHuwNJHmRXEv9QQ/edit"
  },
  {
   "number": 129,
@@ -8709,7 +8837,8 @@
   "total": "1 hr 10 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/129.jpg"
+  "image": "thumbs/129.jpg",
+  "doc": "https://docs.google.com/document/d/1C8-08LFk-V1CvGBV_sfMA5pRyYc4DEYCb70MXWY8PQs/edit"
  },
  {
   "number": 130,
@@ -8776,7 +8905,8 @@
   "total": "1 hr 5 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/130.jpg"
+  "image": "thumbs/130.jpg",
+  "doc": "https://docs.google.com/document/d/1r1u1L007p1gmVXjBXvm0BWZcqBFTb8yX31Uma9e2Bzg/edit"
  },
  {
   "number": 131,
@@ -8853,7 +8983,8 @@
   "total": "30 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/131.jpg"
+  "image": "thumbs/131.jpg",
+  "doc": "https://docs.google.com/document/d/1mJ9oZjFEtYu-e3VUdR2lY9oB5MiUsnpk3dg_LKSyRhQ/edit"
  },
  {
   "number": 132,
@@ -8926,7 +9057,8 @@
   "total": "50 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/132.jpg"
+  "image": "thumbs/132.jpg",
+  "doc": "https://docs.google.com/document/d/10rc0qXFivAUJm6837KkMYR54pjHBQh41qnIlCsVlViA/edit"
  },
  {
   "number": 133,
@@ -8997,7 +9129,8 @@
   "total": "30 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/133.jpg"
+  "image": "thumbs/133.jpg",
+  "doc": "https://docs.google.com/document/d/1UCk2JGL-VC8FmdNfWFYEGRfgMBT3DMg9ECuRfKjrxK4/edit"
  },
  {
   "number": 134,
@@ -9066,7 +9199,8 @@
   "total": "20 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/134.jpg"
+  "image": "thumbs/134.jpg",
+  "doc": "https://docs.google.com/document/d/1Z5DIXbNAUaDQ7kcjrfiFBqxdTafl7H3GIZ_3vKPedYU/edit"
  },
  {
   "number": 135,
@@ -9129,7 +9263,8 @@
   "total": "Overnight + 1 hr",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/135.jpg"
+  "image": "thumbs/135.jpg",
+  "doc": "https://docs.google.com/document/d/1YcaFMA38PWuiLK8bpvnRdliT5zmcpkw06EXmqqebX8E/edit"
  },
  {
   "number": 136,
@@ -9204,7 +9339,8 @@
   "total": "50 min Total (rice)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/136.jpg"
+  "image": "thumbs/136.jpg",
+  "doc": "https://docs.google.com/document/d/15HeiPvDNlIyP5NTdZgTxsOr2mLc7o5qd0lVYClWL1c8/edit"
  },
  {
   "number": 137,
@@ -9263,7 +9399,8 @@
   "total": "25 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/137.jpg"
+  "image": "thumbs/137.jpg",
+  "doc": "https://docs.google.com/document/d/1XZz8-OCJ7mmGM16eGm8Xp5t85Ozu6Sz4dUNam-dqJoI/edit"
  },
  {
   "number": 138,
@@ -9342,7 +9479,8 @@
   "total": "50 min Total (rice)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/138.jpg"
+  "image": "thumbs/138.jpg",
+  "doc": "https://docs.google.com/document/d/19cgvdm0SL99wrnXzS_jlAjOSfBThokBksrj-c9i0L1s/edit"
  },
  {
   "number": 139,
@@ -9415,7 +9553,8 @@
   "total": "45 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/139.jpg"
+  "image": "thumbs/139.jpg",
+  "doc": "https://docs.google.com/document/d/132EAFlSfambu9uaN7Jy4j_zevVC1qeBUi5rHuFo7ssA/edit"
  },
  {
   "number": 140,
@@ -9478,76 +9617,109 @@
   "total": "25 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/140.jpg"
+  "image": "thumbs/140.jpg",
+  "doc": "https://docs.google.com/document/d/1uph2jT9e94ggu4x_dJ5gAhgLkeouaZQm2CwvXyVtvFA/edit"
  },
  {
   "number": 141,
   "title": "Tourtière Style Libanais",
-  "meta": "Main · Makes 2 pies (dinner 4 + 2 lunches, plus 1 to freeze) | 30 min Active | 2 hr Total",
+  "meta": "Main · Makes 2 pies (dinner 4 + 2 lunches, plus 1 to freeze) | 40 min Active | 3 hr 15 min Total",
   "tools": [
-   "Instant Pot, sheet pan, 2 × 9\" pie dishes, potato masher, pastry brush"
+   "Instant Pot IP-Duo80, small skillet, 2 sheet pans, 2 × 9\" pie dishes, small cup, pastry brush"
   ],
   "mise": [
-   "Into IP: onion 1 large minced, garlic 3 cloves pressed, ground pork 450 g (1 lb), ground beef 450 g (1 lb), concentrated broth 250 ml (1 cup), pumpkin pie spice 11 g (2 tbsp), salt 6 g (1 tsp), pepper 1 g (½ tsp), pine nuts 40 g (⅓ cup)",
-   "Potatoes 2 large (500 g): scrub, prick (or breadcrumbs 1½ cups)",
+   "Pine nuts 40 g (⅓ cup)",
+   "Ground pork 450 g (1 lb), ground beef 450 g (1 lb)",
+   "Onion 1 large (250 g): mince",
+   "Spice cup: garlic 15 g (4 cloves) pressed, Lebanese 7-spice 8 g (1 tbsp), cinnamon 1.5 g (½ tsp), MSG 3 g (½ tsp; skip if the broth has it), kosher salt 7 g (1½ tsp)",
+   "Concentrated broth 250 ml (1 cup), beef or chicken",
+   "Finish: instant potato flakes 40 g, pomegranate molasses 20 g (1 tbsp), black pepper 2 g (½ tsp)",
    "Pie dough 4 rounds",
-   "Egg yolk 1 + 1 tsp water"
+   "Egg wash in cup: 1 egg + 1 tbsp water"
   ],
   "ingredient_groups": [
    {
     "label": "Tools",
     "items": [
-     "Instant Pot, sheet pan, 2 × 9\" pie dishes, potato masher, pastry brush"
+     "Instant Pot IP-Duo80, small skillet, 2 sheet pans, 2 × 9\" pie dishes, small cup, pastry brush"
     ]
    },
    {
     "label": "Mise en place (clockwise, in order of use)",
     "items": [
-     "Into IP: onion 1 large minced, garlic 3 cloves pressed, ground pork 450 g (1 lb), ground beef 450 g (1 lb), concentrated broth 250 ml (1 cup), pumpkin pie spice 11 g (2 tbsp), salt 6 g (1 tsp), pepper 1 g (½ tsp), pine nuts 40 g (⅓ cup)",
-     "Potatoes 2 large (500 g): scrub, prick (or breadcrumbs 1½ cups)",
+     "Pine nuts 40 g (⅓ cup)",
+     "Ground pork 450 g (1 lb), ground beef 450 g (1 lb)",
+     "Onion 1 large (250 g): mince",
+     "Spice cup: garlic 15 g (4 cloves) pressed, Lebanese 7-spice 8 g (1 tbsp), cinnamon 1.5 g (½ tsp), MSG 3 g (½ tsp; skip if the broth has it), kosher salt 7 g (1½ tsp)",
+     "Concentrated broth 250 ml (1 cup), beef or chicken",
+     "Finish: instant potato flakes 40 g, pomegranate molasses 20 g (1 tbsp), black pepper 2 g (½ tsp)",
      "Pie dough 4 rounds",
-     "Egg yolk 1 + 1 tsp water"
+     "Egg wash in cup: 1 egg + 1 tbsp water"
     ]
    }
   ],
   "steps": [
    {
-    "label": "Pressure",
-    "text": "Everything in the IP list; High 17 min, natural release 5 min, then vent."
+    "label": "Toast",
+    "text": "Pine nuts in the dry skillet, medium heat, 4 min until golden. Set aside."
    },
    {
-    "label": "Potatoes",
-    "text": "Microwave 8 min, turning once; mash in the IP with the meat."
+    "label": "Brown",
+    "text": "IP Sauté (high): pork and beef, breaking it up, 9 min until well browned. Add onion, 3 min. Add spice cup, 30 sec."
+   },
+   {
+    "label": "Deglaze",
+    "text": "Pour in 250 ml broth; scrape the bottom clean (avoids the Burn warning)."
+   },
+   {
+    "label": "Pressure",
+    "text": "High 15 min; natural release 5 min, then vent."
+   },
+   {
+    "label": "Reduce",
+    "text": "Sauté (high), lid off, 6 min, stirring, until almost no liquid is left."
+   },
+   {
+    "label": "Finish",
+    "text": "Off heat, stir in 40 g potato flakes, 20 g molasses, the pine nuts and 2 g pepper. Taste; salt up to 10 g total."
    },
    {
     "label": "Cool",
-    "text": "Spread on sheet pan 30 min (fast cooling). Oven bake 350°F (175°C) meanwhile."
+    "text": "Spread on sheet pan 1; fridge 1 hr (warm filling makes a soggy crust)."
+   },
+   {
+    "label": "Preheat",
+    "text": "Sheet pan 2 on the lowest rack; oven 400°F (205°C)."
    },
    {
     "label": "Fill",
-    "text": "2 bottom crusts; filling; top crusts. Wet, seal, crimp."
-   },
-   {
-    "label": "Glaze",
-    "text": "Brush yolk wash; cut 5 vents each."
+    "text": "Line 2 pie dishes, fill, add top crusts; seal, crimp. Brush egg wash; cut 5 vents each."
    },
    {
     "label": "Bake",
-    "text": "Second-lowest rack 55 min, until golden. Rest 15 min. Cool pie 2, wrap, freeze."
+    "text": "Pie 1 on the hot sheet pan: 400°F 20 min, then 375°F (190°C) 33 min, until deep golden. Rest 15 min."
+   },
+   {
+    "label": "Freeze",
+    "text": "Wrap pie 2 unbaked; freeze. From frozen: 375°F on a hot sheet pan 80 min; foil the edges if they brown fast."
    },
    {
     "label": "Balance",
     "text": "Add a green salad and pickled beets or a fruit."
    }
   ],
-  "notes": [],
+  "notes": [
+   "Fresh potato instead of flakes: 350 g russet, microwaved and mashed.",
+   "v2 (Dec 19, 2026): meat browned first, filling dried after; 7-spice, cinnamon and pomegranate molasses replace pumpkin pie spice; toasted pine nuts; more salt plus MSG; hotter bake on a preheated sheet pan; whole-egg wash."
+  ],
   "category": "Main",
   "yield": "Makes 2 pies (dinner 4 + 2 lunches, plus 1 to freeze)",
-  "active": "30 min Active",
-  "total": "2 hr Total",
+  "active": "40 min Active",
+  "total": "3 hr 15 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/141.jpg"
+  "image": "thumbs/141.jpg",
+  "doc": "https://docs.google.com/document/d/1MF8_rhv7LYiPGfxSSyutUjMsKptm1fMdE4YDSMuVlkQ/edit"
  },
  {
   "number": 142,
@@ -9636,7 +9808,8 @@
   "total": "40 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/142.jpg"
+  "image": "thumbs/142.jpg",
+  "doc": "https://docs.google.com/document/d/1fsr0xnjlBWHuvO70o6dBOYTKu09ZtNfZdVr7H3R1xuI/edit"
  },
  {
   "number": 143,
@@ -9715,7 +9888,8 @@
   "total": "4 hr 30 min Total (marinade)",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/143.jpg"
+  "image": "thumbs/143.jpg",
+  "doc": "https://docs.google.com/document/d/1ZrCBZ18-4jel34UYldwIsS9kYhIwgqOdJBE2UCjee3I/edit"
  },
  {
   "number": 144,
@@ -9780,7 +9954,8 @@
   "total": "20 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/144.jpg"
+  "image": "thumbs/144.jpg",
+  "doc": "https://docs.google.com/document/d/1D28IfaWkaKJVpzsMliNK21mnw7iPJ0w4wPVOU4iuT3A/edit"
  },
  {
   "number": 145,
@@ -9849,7 +10024,8 @@
   "total": "45 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/145.jpg"
+  "image": "thumbs/145.jpg",
+  "doc": "https://docs.google.com/document/d/1E_7AJUegUwJaYyEhysLfeGxaoKGPVc35adS4p08Fp4Y/edit"
  },
  {
   "number": 146,
@@ -9922,7 +10098,8 @@
   "total": "35 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/146.jpg"
+  "image": "thumbs/146.jpg",
+  "doc": "https://docs.google.com/document/d/11-4kIhGeYK7vQiY0_7mcoRDk053ePgqmzEJsFOpS5Bc/edit"
  },
  {
   "number": 147,
@@ -9999,7 +10176,8 @@
   "total": "35 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/147.jpg"
+  "image": "thumbs/147.jpg",
+  "doc": "https://docs.google.com/document/d/1W8PfFjEIoue8Bt6Zxca5Nj7YMPMMolw0P5DJvEyiYZE/edit"
  },
  {
   "number": 148,
@@ -10070,7 +10248,8 @@
   "total": "50 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/148.jpg"
+  "image": "thumbs/148.jpg",
+  "doc": "https://docs.google.com/document/d/1qaFQ-DDLm7Phk2qAR_H5zGQ4n4SA0QmuLoFmdt7orlk/edit"
  },
  {
   "number": 149,
@@ -10133,7 +10312,8 @@
   "total": "12 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/149.jpg"
+  "image": "thumbs/149.jpg",
+  "doc": "https://docs.google.com/document/d/1JHo1anMJYhe9NL9IpU7Ns8a61PesJFuc6wA5TivMLaQ/edit"
  },
  {
   "number": 150,
@@ -10198,7 +10378,8 @@
   "total": "50 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/150.jpg"
+  "image": "thumbs/150.jpg",
+  "doc": "https://docs.google.com/document/d/1E4SIP0LWjufkycbxeqo8ucDLjbcglQtKu4qyyugWat8/edit"
  },
  {
   "number": 151,
@@ -10273,7 +10454,8 @@
   "total": "1 hr Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/151.jpg"
+  "image": "thumbs/151.jpg",
+  "doc": "https://docs.google.com/document/d/1KKpBbCoT-_KOUxLC4izoTxDph4O_E6ttSV3ahX29DT0/edit"
  },
  {
   "number": 152,
@@ -10348,7 +10530,8 @@
   "total": "35 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/152.jpg"
+  "image": "thumbs/152.jpg",
+  "doc": "https://docs.google.com/document/d/1RR2Te3t_zBXffhRMbT6_G0yg-ZrQcO8mxQ4KkgPB77U/edit"
  },
  {
   "number": 153,
@@ -10427,7 +10610,8 @@
   "total": "30 min Total",
   "household": false,
   "source": "Recipes v3",
-  "image": "thumbs/153.jpg"
+  "image": "thumbs/153.jpg",
+  "doc": "https://docs.google.com/document/d/134n5sJfiKAU0EqWKZbjx2Zsw4vkWgajuTs68yD0TUZ8/edit"
  },
  {
   "number": 154,
@@ -10473,7 +10657,8 @@
   "total": "",
   "household": true,
   "source": "Recipes v3",
-  "image": "thumbs/154.jpg"
+  "image": "thumbs/154.jpg",
+  "doc": "https://docs.google.com/document/d/1ZG7EaBT5-E_eOAMYFK0gYYlqJHxl7VbMG81eZg99y0E/edit"
  },
  {
   "number": 155,
@@ -10529,7 +10714,8 @@
   "household": true,
   "source": "Recipes v3",
   "image": "thumbs/155.jpg",
-  "image_note": "drawn illustration"
+  "image_note": "drawn illustration",
+  "doc": "https://docs.google.com/document/d/1VJfeH7aij3tRdgli9z4gZqSomC0GHqhofRdMS2snTOQ/edit"
  },
  {
   "number": 156,
@@ -10581,7 +10767,8 @@
   "household": true,
   "source": "Recipes v3",
   "image": "thumbs/156.jpg",
-  "image_note": "drawn illustration"
+  "image_note": "drawn illustration",
+  "doc": "https://docs.google.com/document/d/187BKbdbTVhMt2yqFxWV-B0L4sfijAQ2MLrRe0rb3CGo/edit"
  },
  {
   "number": 157,
@@ -10632,7 +10819,8 @@
   "household": true,
   "source": "Recipes v3",
   "image": "thumbs/157.jpg",
-  "image_note": "drawn illustration"
+  "image_note": "drawn illustration",
+  "doc": "https://docs.google.com/document/d/1CsO9mdJyuzMTgkHE1NVrSEu5pgbgETi4d4Y5B2Dgre4/edit"
  },
  {
   "number": 158,
@@ -10678,7 +10866,8 @@
   "household": true,
   "source": "Recipes v3",
   "image": "thumbs/158.jpg",
-  "image_note": "drawn illustration"
+  "image_note": "drawn illustration",
+  "doc": "https://docs.google.com/document/d/1dOY8lyktQDefSrVR7BcTrW462YyPcH2rfIG0s63Aa0Q/edit"
  },
  {
   "number": 159,
@@ -10748,7 +10937,8 @@
   "household": false,
   "source": "Imose",
   "image": "thumbs/159.jpg",
-  "image_note": "stand-in photo from recipe 141"
+  "image_note": "stand-in photo from recipe 141",
+  "doc": "https://docs.google.com/document/d/1AEXcOGrEqgtI-cSdGl5wX68c_087HJFS9OHEIeFuBMs/edit"
  },
  {
   "number": 160,
@@ -10818,7 +11008,8 @@
   "household": false,
   "source": "Imose",
   "image": "thumbs/160.jpg",
-  "image_note": "stand-in photo from recipe 063"
+  "image_note": "stand-in photo from recipe 063",
+  "doc": "https://docs.google.com/document/d/1NuLiijPKoxoLhp__iwGL_ItfQasGNWZkoA6AXisyZ7w/edit"
  },
  {
   "number": 161,
@@ -10888,7 +11079,8 @@
   "household": false,
   "source": "Imose",
   "image": "thumbs/161.jpg",
-  "image_note": "stand-in photo from recipe 129"
+  "image_note": "stand-in photo from recipe 129",
+  "doc": "https://docs.google.com/document/d/17KQG0NRy_4-T5xRM7qPQlPqNkolBHqf9hUs-HtHTR-E/edit"
  },
  {
   "number": 162,
@@ -10964,7 +11156,8 @@
   "household": false,
   "source": "Imose",
   "image": "thumbs/162.jpg",
-  "image_note": "stand-in photo from recipe 064"
+  "image_note": "stand-in photo from recipe 064",
+  "doc": "https://docs.google.com/document/d/1A2nZRLijER8uW_W1YkZomfiKK8pQfVwPbOBzBwMdDBY/edit"
  },
  {
   "number": 163,
@@ -11040,7 +11233,8 @@
   "household": false,
   "source": "Imose",
   "image": "thumbs/163.jpg",
-  "image_note": "stand-in photo from recipe 017"
+  "image_note": "stand-in photo from recipe 017",
+  "doc": "https://docs.google.com/document/d/1nXZHgjfyWyjqarjatlu8ivyhI47AA3fSBQ2MviimB1Q/edit"
  },
  {
   "number": 164,
@@ -11112,7 +11306,8 @@
   "household": false,
   "source": "Imose",
   "image": "thumbs/164.jpg",
-  "image_note": "stand-in photo from recipe 044"
+  "image_note": "stand-in photo from recipe 044",
+  "doc": "https://docs.google.com/document/d/1rYBRD5Lqetya3VeYnMdYeOOGIASfCX4f2SWJyPp608k/edit"
  },
  {
   "number": 165,
@@ -11184,7 +11379,8 @@
   "household": false,
   "source": "Imose",
   "image": "thumbs/165.jpg",
-  "image_note": "stand-in photo from recipe 075"
+  "image_note": "stand-in photo from recipe 075",
+  "doc": "https://docs.google.com/document/d/14T-2VUf2h00AJ2AyBfY6YhNSrCxdTNJEQaiAX8lQRro/edit"
  },
  {
   "number": 166,
@@ -11250,7 +11446,8 @@
   "household": false,
   "source": "Imose",
   "image": "thumbs/166.jpg",
-  "image_note": "drawn illustration"
+  "image_note": "drawn illustration",
+  "doc": "https://docs.google.com/document/d/1mZiZZjloSChSXKt7InDmniEcHOsH4nHFF7xG-stcSjQ/edit"
  },
  {
   "number": 167,
@@ -11322,7 +11519,8 @@
   "household": false,
   "source": "Imose",
   "image": "thumbs/167.jpg",
-  "image_note": "stand-in photo from recipe 145"
+  "image_note": "stand-in photo from recipe 145",
+  "doc": "https://docs.google.com/document/d/1cOXoVQLch0vyPHQhi21LO2jQEyYFcUKhxptoQS5pmWU/edit"
  },
  {
   "number": 168,
@@ -11382,7 +11580,8 @@
   "household": false,
   "source": "Imose",
   "image": "thumbs/168.jpg",
-  "image_note": "drawn illustration"
+  "image_note": "drawn illustration",
+  "doc": "https://docs.google.com/document/d/1MiGS5vyMYHMYV-7xlflcvLmO3FUUQ0mhF-rQ0s-Bmac/edit"
  },
  {
   "number": 169,
@@ -11466,19 +11665,20 @@
   "household": false,
   "source": "Imose",
   "image": "thumbs/169.jpg",
-  "image_note": "photo supplied by Sacha (cropped)"
+  "image_note": "photo supplied by Sacha (cropped)",
+  "doc": "https://docs.google.com/document/d/1Lb7gTXyM6X0oGy7lNjOf98d8fM7XxNxOvFr8d3nh53A/edit"
  },
  {
   "number": 170,
   "title": "Daiquiri",
   "meta": "Drink · Makes 1 drink | 3 min Active | 18 min Total (frozen glass)",
   "tools": [
-   "Shaker tins, jigger, Hawthorne strainer, citrus press, coupe glass"
+   "Shaker tins, jigger, bar spoon, Hawthorne strainer, citrus press, coupe glass"
   ],
   "mise": [
    "Coupe glass: into the freezer",
    "Lime 1: halve, juice 30 ml (1 oz)",
-   "Caster sugar 12 g (1 tbsp)",
+   "Sugar 12 g (1 tbsp)",
    "White rum 60 ml (2 oz)",
    "Ice"
   ],
@@ -11486,7 +11686,7 @@
    {
     "label": "Tools",
     "items": [
-     "Shaker tins, jigger, Hawthorne strainer, citrus press, coupe glass"
+     "Shaker tins, jigger, bar spoon, Hawthorne strainer, citrus press, coupe glass"
     ]
    },
    {
@@ -11494,7 +11694,7 @@
     "items": [
      "Coupe glass: into the freezer",
      "Lime 1: halve, juice 30 ml (1 oz)",
-     "Caster sugar 12 g (1 tbsp)",
+     "Sugar 12 g (1 tbsp)",
      "White rum 60 ml (2 oz)",
      "Ice"
     ]
@@ -11506,8 +11706,8 @@
     "text": "Coupe in the freezer 15 min."
    },
    {
-    "label": "Build",
-    "text": "Lime juice, sugar and rum in the small tin; stir 5 sec to start the sugar dissolving."
+    "label": "Dissolve",
+    "text": "Lime juice + sugar in the small tin; stir with the bar spoon 15 sec, until no grains remain. Add the rum."
    },
    {
     "label": "Shake",
@@ -11528,7 +11728,8 @@
   "total": "18 min Total (frozen glass)",
   "household": false,
   "source": "Cocktail class",
-  "image": "thumbs/170.jpg"
+  "image": "thumbs/170.jpg",
+  "doc": "https://docs.google.com/document/d/1xkVWTUx9bZa1rTcuYzZHkqBC936duvPeC1SkmdjevBw/edit"
  },
  {
   "number": 171,
@@ -11539,7 +11740,7 @@
   ],
   "mise": [
    "Lime 1: cut into 4 wedges",
-   "Caster sugar 12 g (1 tbsp)",
+   "Sugar 12 g (1 tbsp)",
    "Mint 8 leaves, plus 1 sprig for the bouquet",
    "White rum 60 ml (2 oz)",
    "Ice; soda water 15 ml (1 small splash)"
@@ -11555,7 +11756,7 @@
     "label": "Mise en place (clockwise, in order of use)",
     "items": [
      "Lime 1: cut into 4 wedges",
-     "Caster sugar 12 g (1 tbsp)",
+     "Sugar 12 g (1 tbsp)",
      "Mint 8 leaves, plus 1 sprig for the bouquet",
      "White rum 60 ml (2 oz)",
      "Ice; soda water 15 ml (1 small splash)"
@@ -11565,7 +11766,7 @@
   "steps": [
    {
     "label": "Muddle",
-    "text": "Lime wedges in the tall glass, sugar on top; press gently to release the juice and peel oils."
+    "text": "Lime wedges in the tall glass, sugar on top; press gently 15 sec, until the sugar dissolves in the lime juice."
    },
    {
     "label": "Mint",
@@ -11593,7 +11794,8 @@
   "total": "4 min Total",
   "household": false,
   "source": "Cocktail class",
-  "image": "thumbs/171.jpg"
+  "image": "thumbs/171.jpg",
+  "doc": "https://docs.google.com/document/d/1juCzHVqvbHDCcpGJL0EsoTmxMGpy-bRZlf7jnZoIOkA/edit"
  },
  {
   "number": 172,
@@ -11648,7 +11850,8 @@
   "total": "2 min Total",
   "household": false,
   "source": "Cocktail class",
-  "image": "thumbs/172.jpg"
+  "image": "thumbs/172.jpg",
+  "doc": "https://docs.google.com/document/d/1N8gE-BXf7PJIlJ8Prm0iW_fftpa3e8-nxPvnXcJ5xeE/edit"
  },
  {
   "number": 173,
@@ -11703,7 +11906,8 @@
   "total": "2 min Total",
   "household": false,
   "source": "Cocktail class",
-  "image": "thumbs/173.jpg"
+  "image": "thumbs/173.jpg",
+  "doc": "https://docs.google.com/document/d/1MYpFweGp0N5a0OiA8OpXFm-kfiUlihcO1nEz6Cm5KwM/edit"
  },
  {
   "number": 174,
@@ -11772,19 +11976,20 @@
   "total": "5 min Total",
   "household": false,
   "source": "Cocktail class",
-  "image": "thumbs/174.jpg"
+  "image": "thumbs/174.jpg",
+  "doc": "https://docs.google.com/document/d/1BhxlR1olaVG39G5kgPFF4dK20UAlIrun-G4s8aWgj2w/edit"
  },
  {
   "number": 175,
   "title": "Old Cuban",
   "meta": "Drink · Makes 1 drink | 3 min Active | 18 min Total (frozen glass)",
   "tools": [
-   "Shaker tins, jigger, Hawthorne strainer, fine strainer, citrus press, coupe glass"
+   "Shaker tins, jigger, bar spoon, Hawthorne strainer, fine strainer, citrus press, coupe glass"
   ],
   "mise": [
    "Coupe glass: into the freezer",
    "Lime 1: halve, juice 22 ml (¾ oz)",
-   "Caster sugar 8 g (2 tsp)",
+   "Sugar 8 g (2 tsp)",
    "Mint 7 leaves (or strawberries 3: hull, halve), plus 1 to garnish",
    "Rum 45 ml (1½ oz)",
    "Ice; sparkling wine 60 ml (2 oz), cold"
@@ -11793,7 +11998,7 @@
    {
     "label": "Tools",
     "items": [
-     "Shaker tins, jigger, Hawthorne strainer, fine strainer, citrus press, coupe glass"
+     "Shaker tins, jigger, bar spoon, Hawthorne strainer, fine strainer, citrus press, coupe glass"
     ]
    },
    {
@@ -11801,7 +12006,7 @@
     "items": [
      "Coupe glass: into the freezer",
      "Lime 1: halve, juice 22 ml (¾ oz)",
-     "Caster sugar 8 g (2 tsp)",
+     "Sugar 8 g (2 tsp)",
      "Mint 7 leaves (or strawberries 3: hull, halve), plus 1 to garnish",
      "Rum 45 ml (1½ oz)",
      "Ice; sparkling wine 60 ml (2 oz), cold"
@@ -11814,8 +12019,12 @@
     "text": "Coupe in the freezer 15 min."
    },
    {
+    "label": "Dissolve",
+    "text": "Lime juice + sugar in the small tin; stir with the bar spoon 15 sec, until no grains remain."
+   },
+   {
     "label": "Build",
-    "text": "Lime juice, sugar, mint (or strawberries) and rum in the small tin."
+    "text": "Mint (or strawberries) and rum into the tin."
    },
    {
     "label": "Shake",
@@ -11843,6 +12052,138 @@
   "total": "18 min Total (frozen glass)",
   "household": false,
   "source": "Cocktail class",
-  "image": "thumbs/175.jpg"
+  "image": "thumbs/175.jpg",
+  "doc": "https://docs.google.com/document/d/1KD9QI1xqHp3PPd4-43YfQMBQEiH6R5TF5cqB17tv-8I/edit"
+ },
+ {
+  "number": 176,
+  "title": "Keeping Produce Fresh",
+  "meta": "Household · Fridge, counter and pantry | Storage guide",
+  "tools": [],
+  "mise": [],
+  "ingredient_groups": [
+   {
+    "label": "Supplies",
+    "items": [
+     "Paper towels, paper bags, foil, jars, white vinegar",
+     "Wax or cheese paper, plastic wrap, zip bags"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "label": "Berries",
+    "text": "Swirl in 1 part white vinegar to 10 parts water; drain, rinse, dry well on a towel. Fridge in a paper-towel-lined box. Strawberries keep about 2 weeks, raspberries about 1."
+   },
+   {
+    "label": "Soft herbs",
+    "text": "Parsley, cilantro: trim, stand in a jar of water, loose bag over the top, fridge. Basil: same jar on the counter (cold blackens it)."
+   },
+   {
+    "label": "Asparagus",
+    "text": "Trim, stand in 2 cm water, bag over the tips, fridge. About 1 week."
+   },
+   {
+    "label": "Lettuce",
+    "text": "Dry in the salad spinner; store with a paper towel in the bag or box."
+   },
+   {
+    "label": "Celery, broccoli",
+    "text": "Wrap tightly in foil; fridge. Celery stays crisp about 4 weeks."
+   },
+   {
+    "label": "Mushrooms",
+    "text": "Paper bag in the fridge, never sealed plastic."
+   },
+   {
+    "label": "Tomatoes",
+    "text": "Ripe: counter, stem up, one layer, out of the sun. Unripe: paper bag. Overripe: fridge; back to room temperature before eating."
+   },
+   {
+    "label": "Bananas",
+    "text": "Counter, away from other fruit (they speed its ripening)."
+   },
+   {
+    "label": "Onions, potatoes",
+    "text": "Cool, dark, airy place, never together. A mesh bag (or pantyhose knotted between onions) keeps air around each one."
+   },
+   {
+    "label": "One bad one",
+    "text": "Remove any rotten apple, onion or potato at once; it spoils the rest."
+   },
+   {
+    "label": "Cheese",
+    "text": "Wax or cheese paper, then a loose zip bag, in the cheese drawer. A thin film of butter on the cut face stops drying."
+   },
+   {
+    "label": "Guacamole",
+    "text": "Press plastic wrap right onto the surface; the pit only protects what it touches."
+   },
+   {
+    "label": "Fridge",
+    "text": "Wipe shelves and drawers monthly; leftover mold spreads to new food."
+   }
+  ],
+  "notes": [
+   "From a 2012 BuzzFeed list, checked. Left out: ethylene-absorber pods and \"herb saver\" gadgets (little proven gain), apples with potatoes and banana-crown wrap (weak evidence), cooking spray on guacamole."
+  ],
+  "category": "Household",
+  "yield": "Fridge, counter and pantry",
+  "active": "Storage guide",
+  "total": "",
+  "household": true,
+  "source": "Storage tips (BuzzFeed, checked)",
+  "doc": "https://docs.google.com/document/d/1KVcmeohFWYW_1HmWtWojGAatblt_oNFOxtc9-RC0wsI/edit"
+ },
+ {
+  "number": 177,
+  "title": "Freezing for Freshness",
+  "meta": "Household · Freezer | Storage guide",
+  "tools": [],
+  "mise": [],
+  "ingredient_groups": [
+   {
+    "label": "Supplies",
+    "items": [
+     "Zip freezer bags, ice-cube tray, olive oil, marker"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "label": "Green onions",
+    "text": "Slice, dry completely (wet ones get freezer burn), freeze flat in a zip bag. Use straight from frozen in cooking."
+   },
+   {
+    "label": "Ginger",
+    "text": "Freeze whole, unpeeled, in a zip bag. Microplane straight from frozen, peel and all."
+   },
+   {
+    "label": "Hardy herbs",
+    "text": "Rosemary, sage, thyme, oregano: chop, pack an ice-cube tray, cover with olive oil, freeze; cubes into a bag. Drop a cube in the pan. Dill, basil, mint: use fresh."
+   },
+   {
+    "label": "Drying",
+    "text": "Thyme or rosemary you won't use within a week: tie loosely, hang in open air until crisp."
+   },
+   {
+    "label": "Nuts",
+    "text": "Freeze raw in a zip bag. Toast only what you need: 175°C (350°F) 8 min, until fragrant. Toasting before freezing makes them go stale sooner."
+   },
+   {
+    "label": "Bags",
+    "text": "Press out the air; label with the date."
+   }
+  ],
+  "notes": [
+   "Never keep herbs or garlic in oil at room temperature (botulism risk); the freezer is safe."
+  ],
+  "category": "Household",
+  "yield": "Freezer",
+  "active": "Storage guide",
+  "total": "",
+  "household": true,
+  "source": "Storage tips (BuzzFeed, checked)",
+  "doc": "https://docs.google.com/document/d/1AfZM7mZKtaMy190234FlhV2rurNqoo90Q0uVDhqWf8g/edit"
  }
 ]

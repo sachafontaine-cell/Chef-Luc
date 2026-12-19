@@ -55,7 +55,7 @@ export function AddRecipe() {
       const image_data = dish ? await thumbnail(dish.file).catch(() => undefined) : undefined
       const { remarks: _r, ...fields } = card
       const r = await familyAction({ a: 'addRecipe', recipe: { ...fields, image_data, original_text: text.slice(0, 4000) } })
-      if (!r?.ok) throw new Error(r?.error === 'action' ? 'le script Google n’est pas encore à jour (v1.4.0). Réessayez dans 5 minutes' : String(r?.error || 'refusé'))
+      if (!r?.ok) throw new Error(r?.error === 'action' ? 'le script Google n’est pas encore à jour (v1.9.0). Réessayez dans 5 minutes' : String(r?.error || 'refusé'))
       await refreshLibrary(true)
       draft.set(''); setPages([]); setDish(null); setStage({ s: 'input' })
       go(findRecipe(r.number) ? `#/r/${r.number}` : '#/')

@@ -1,12 +1,12 @@
-// The recipe library: the card file exactly as kept in Drive ("Recipes AI-ready" folder), plus what
-// the app derives from it (minutes, dishes to wash, search text).
-// A copy is built in, so the app works offline from the first launch; when the family script has a
-// newer chef_luc_recipes_vN.json, that one replaces it (and is kept on the phone).
+// The recipe library: the recipe cards as kept in Drive (one Google Doc per recipe in "Recipes AI-ready /
+// Chef Luc recipe cards", read by the family script), plus what the app derives from them (minutes, dishes
+// to wash, search text). A copy is built in, so the app works offline from the first launch; when the family
+// script has a newer list, that one replaces it (and is kept on the phone).
 import raw from '../data/recipes.json'
 import { createStore } from './store'
 
 /** The version of the built-in copy (src/data/recipes.json). */
-export const BUNDLED_VERSION = 17
+export const BUNDLED_VERSION = 21
 
 export interface Step { label: string; text: string }
 export interface Recipe {
@@ -24,6 +24,8 @@ export interface Recipe {
   steps: Step[]
   notes: string[]
   image: string
+  /** The recipe's card (Google Doc): edit it or print it there. */
+  doc: string
   /** Last change saved from Chef Luc: date and name. */
   edited: string
   editNote: string
@@ -76,6 +78,8 @@ interface Raw {
   /** Photo of a recipe added from the app (small JPEG). */
   image_data?: string
   edited?: string; edit_note?: string
+  /** Link to the recipe's card (Google Doc). */
+  doc?: string
   ingredient_groups: { label: string; items: string[] }[]
 }
 
@@ -90,7 +94,7 @@ function derive(r: Raw): Recipe {
     tools: (r.tools || []).flatMap((t) => t.split(/,(?![^(]*\))/).map((x) => x.trim()).filter(Boolean)),
     mise, miseLabel: group && !/^mise/i.test(group.label) ? group.label : 'Mise en place',
     steps: r.steps || [], notes: r.notes || [], image: r.image_data || (r.image ? import.meta.env.BASE_URL + r.image : ''),
-    edited: r.edited || '', editNote: r.edit_note || '',
+    doc: r.doc || '', edited: r.edited || '', editNote: r.edit_note || '',
     activeMin: m ? +m[1] : null, wash: d.wash, washCount: d.count, group: groupOf(r.category),
     search: fold([r.title, String(r.number), ...mise].join(' ')),
   }

@@ -1,5 +1,5 @@
-// "Garder dans la recette": a change is saved in the family recipe file in Drive (the one card both
-// apps and the printed cards come from). The new text replaces the old one; no history is kept.
+// "Garder dans la recette": the change is written into the recipe's card (its Google Doc in Drive, the one
+// place the recipe lives). The new text replaces the old one; the Doc's version history keeps the old one.
 import { familyAction, familyKey, refreshLibrary } from './family'
 import type { Recipe, Step } from './recipes'
 import { applyPatch, versions, type Patch } from './versions'
@@ -8,7 +8,7 @@ export async function saveEdit(number: number, mise: string[], steps: Step[], su
   if (!familyKey()) throw new Error('lien famille absent : ouvrez une fois le lien du Control Center dans Chrome')
   if (typeof navigator !== 'undefined' && navigator.onLine === false) throw new Error('pas de connexion internet')
   const r = await familyAction({ a: 'updateRecipe', number, mise, steps, summary })
-  if (!r?.ok) throw new Error(r?.error === 'action' ? 'le script Google n’est pas encore à jour (v1.5.0) ; réessayez dans 5 minutes' : String(r?.error || 'refusé'))
+  if (!r?.ok) throw new Error(r?.error === 'action' ? 'le script Google n’est pas encore à jour (v1.9.0) ; réessayez dans 5 minutes' : String(r?.error || 'refusé'))
   await refreshLibrary(true)
 }
 

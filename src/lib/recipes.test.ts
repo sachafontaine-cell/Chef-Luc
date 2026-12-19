@@ -3,12 +3,14 @@ import { dishes, emptyQuery, fold, recipe, RECIPES, search } from './recipes'
 import { proteins, toFacets } from './family'
 
 describe('the recipe library', () => {
-  it('loads every card with steps and a photo', () => {
-    expect(RECIPES.length).toBe(175)
+  it('loads every card with steps, its Google Doc and a photo', () => {
+    expect(RECIPES.length).toBe(177)
     for (const r of RECIPES) {
       expect(r.title, `recipe ${r.number}`).toBeTruthy()
       expect(r.steps.length, `recipe ${r.number}`).toBeGreaterThan(0)
-      expect(r.image, `recipe ${r.number}`).toMatch(/thumbs\/\d{3}\.jpg$/)
+      expect(r.doc, `recipe ${r.number}`).toMatch(/^https:\/\/docs\.google\.com\/document\/d\/[\w-]+\/edit$/)
+      // 176-177 (storage guides) have no photo yet.
+      if (r.number <= 175) expect(r.image, `recipe ${r.number}`).toMatch(/thumbs\/\d{3}\.jpg$/)
     }
   })
   it('reads active minutes', () => {
