@@ -2,7 +2,8 @@
 // place the recipe lives). The new text replaces the old one; the Doc's version history keeps the old one.
 import { familyAction, familyKey, refreshLibrary } from './family'
 import type { Recipe, Step } from './recipes'
-import { applyPatch, versions, type Patch } from './versions'
+import { recipeSaved, session } from './session'
+import { applyPatch, renumber, versions, type Patch } from './versions'
 
 export async function saveEdit(number: number, mise: string[], steps: Step[], summary: string): Promise<void> {
   if (!familyKey()) throw new Error('lien famille absent : ouvrez une fois le lien du Control Center dans Chrome')
@@ -12,9 +13,12 @@ export async function saveEdit(number: number, mise: string[], steps: Step[], su
   await refreshLibrary(true)
 }
 
-export const saveToRecipe = (r: Recipe, patch: Patch, summary: string) => {
+/** option: numbered as the recipe being cooked, which may carry changes for tonight. */
+export async function saveToRecipe(r: Recipe, option: Patch, summary: string) {
+  const s = session.get(), patch = renumber(r, s?.recipe === r.number ? s.patch : undefined, option)
   const next = applyPatch(r, patch)
-  return saveEdit(r.number, next.mise, next.steps, summary)
+  await saveEdit(r.number, next.mise, next.steps, summary)
+  recipeSaved(r, patch)
 }
 
 /**

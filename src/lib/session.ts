@@ -4,7 +4,7 @@ import { createStore } from './store'
 import { familyPortions, type Portions } from './portions'
 import { recipe as findRecipe, type Recipe } from './recipes'
 import { familyCounts } from './settings'
-import { applyPatch, current, mergePatch, type Patch } from './versions'
+import { applyPatch, current, mergePatch, renumber, resolve, type LineEdit, type Patch } from './versions'
 
 export interface Timer { id: string; label: string; ms: number; endAt: number; step?: number; quiet?: boolean }
 export interface Session {
@@ -49,9 +49,27 @@ export function cooking(s: Session | null): Recipe | undefined {
   const base = s ? findRecipe(s.recipe) : undefined
   return base && applyPatch(current(base), s!.patch)
 }
-export const addTonight = (p: Patch) => edit((s) => ({ ...s, patch: mergePatch(s.patch, p) }))
+/** Changes tonight's patch (and the recipe under it, after a save); what is checked off follows its line. */
+function repatch(s: Session, base: Recipe, patch: Patch | undefined, was: Recipe = base, moved = { mise: (i: number) => i, steps: (i: number) => i }): Session {
+  const before = resolve(was, s.patch).from, after = resolve(base, patch).from
+  const follow = (k: 'mise' | 'steps') => s[k].map((n) => after[k].indexOf(moved[k](before[k][n]))).filter((n) => n >= 0)
+  return { ...s, patch, mise: follow('mise'), steps: follow('steps') }
+}
+const baseOf = (s: Session) => { const r = findRecipe(s.recipe); return r && current(r) }
+/** p: an option from Luc, numbered as the recipe being cooked. */
+export const addTonight = (p: Patch) => edit((s) => { const b = baseOf(s); return b ? repatch(s, b, mergePatch(s.patch, renumber(b, s.patch, p))) : s })
 /** Back to the recipe as written, for tonight. */
-export const clearTonight = () => edit((s) => ({ ...s, patch: undefined }))
+export const clearTonight = () => edit((s) => { const b = baseOf(s); return b ? repatch(s, b, undefined) : { ...s, patch: undefined } })
+/** Lines were added to or removed from the recipe itself (p, saved over `was`): keep tonight's changes and checks on their lines. */
+export const recipeSaved = (was: Recipe, p: Patch) => edit((s) => {
+  const b = baseOf(s), next = applyPatch(was, p)
+  if (!b || s.recipe !== was.number || b.mise.length !== next.mise.length || b.steps.length !== next.steps.length) return s
+  const { from } = resolve(was, p)
+  const mover = (k: 'mise' | 'steps') => (i: number) => (i < was[k].length ? from[k].indexOf(i) : i + next[k].length - was[k].length)
+  const moved = { mise: mover('mise'), steps: mover('steps') }
+  const shift = (list: LineEdit[] = [], to: (i: number) => number) => list.map((e) => ({ ...e, i: to(e.i) })).filter((e) => e.i >= 0)
+  return repatch(s, b, s.patch && { mise: shift(s.patch.mise, moved.mise), steps: shift(s.patch.steps, moved.steps) }, was, moved)
+})
 export const allDone = (s: Session, r: Recipe) => r.steps.length > 0 && r.steps.every((_, i) => s.steps.includes(i))
 /** The first step not done yet: what the cook should be looking at. */
 export const currentStep = (s: Session, r: Recipe) => r.steps.findIndex((_, i) => !s.steps.includes(i))

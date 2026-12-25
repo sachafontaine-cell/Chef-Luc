@@ -46,7 +46,7 @@ describe('recipe versions', () => {
     expect(out.mise[1]).toBe('Chicken breast 800 g')
     expect(out.mise.length).toBe(satay.mise.length)
     expect(out.steps.at(-1)).toEqual({ label: 'Garnish', text: 'Cilantro on top.' })
-    expect(changed(satay, out)).toEqual({ mise: [1], steps: [6] })
+    expect(changed(satay, { mise: [{ i: 1, text: 'Chicken breast 800 g' }], steps: [{ i: 6, label: 'Garnish', text: 'Cilantro on top.' }] })).toEqual({ mise: [1], steps: [6], removed: 0 })
   })
   it('later edits to the same line win', () => {
     expect(mergePatch({ mise: [{ i: 0, text: 'a' }] }, { mise: [{ i: 0, text: 'b' }] }).mise).toEqual([{ i: 0, text: 'b' }])

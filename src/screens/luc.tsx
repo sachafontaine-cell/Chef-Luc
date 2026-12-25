@@ -37,14 +37,14 @@ function Changes({ option, ctx }: { option: Option; ctx: Context }) {
   return (
     <div class="changes">
       {(option.patch.mise ?? []).map((e) => <div class="change">
-        <div class="label">Mise en place {e.i + 1}{e.i >= r.mise.length ? ' (nouvelle)' : ''}</div>
+        <div class="label">Mise en place {e.i + 1}{e.cut ? ' (supprimée)' : e.i >= r.mise.length ? ' (nouvelle)' : ''}</div>
         {r.mise[e.i] && <div class="old">{r.mise[e.i]}</div>}
-        <div class="new">{e.text}</div>
+        {!e.cut && <div class="new">{e.text}</div>}
       </div>)}
       {(option.patch.steps ?? []).map((e) => <div class="change">
-        <div class="label">Étape {e.i + 1}{e.i >= r.steps.length ? ' (nouvelle)' : ''}</div>
-        {r.steps[e.i] && <div class="old">{r.steps[e.i].text}</div>}
-        <div class="new">{e.label && <b>{e.label}. </b>}{e.text}</div>
+        <div class="label">Étape {e.i + 1}{e.cut ? ' (supprimée)' : e.i >= r.steps.length ? ' (nouvelle)' : ''}</div>
+        {r.steps[e.i] && <div class="old">{e.cut && <b>{r.steps[e.i].label}. </b>}{r.steps[e.i].text}</div>}
+        {!e.cut && <div class="new">{e.label && <b>{e.label}. </b>}{e.text}</div>}
       </div>)}
     </div>
   )
@@ -143,8 +143,8 @@ export function LucSheet({ mode, ctx, onClose }: { mode: LucMode; ctx: Context; 
           const o = stage.reply.options[stage.pick]
           return <div class="card card-pad stack">
             <div><b>{o.title}</b>{o.why && <div class="muted">{o.why}</div>}</div>
-            {(o.patch.mise ?? []).map((e) => <div class="new">{e.text}</div>)}
-            {(o.patch.steps ?? []).map((e) => <div class="new"><b>{e.label || ctx.recipe.steps[e.i]?.label}. </b>{e.text}</div>)}
+            {(o.patch.mise ?? []).map((e) => (e.cut ? <div class="change"><div class="old">{ctx.recipe.mise[e.i]}</div></div> : <div class="new">{e.text}</div>))}
+            {(o.patch.steps ?? []).map((e) => (e.cut ? <div class="change"><div class="old"><b>{ctx.recipe.steps[e.i]?.label}. </b>{ctx.recipe.steps[e.i]?.text}</div></div> : <div class="new"><b>{e.label || ctx.recipe.steps[e.i]?.label}. </b>{e.text}</div>))}
             <button class="btn btn-primary press" onClick={() => { addTonight(o.patch); onClose() }}>Utiliser ce soir</button>
             <button class="btn btn-secondary press" onClick={() => setStage({ ...stage, s: 'save', summary: o.title })}>Garder dans la recette…</button>
             {stage.reply.options.length > 1 && <button class="link" onClick={() => setStage({ ...stage, pick: -1 })}>← Autres remplaçants</button>}

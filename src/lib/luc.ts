@@ -2,7 +2,7 @@
 // tools and family, the recipe as cooked right now, the current step, and the question.
 import type { Recipe } from './recipes'
 import { familyText, type Settings } from './settings'
-import type { LineEdit, Patch } from './versions'
+import { resolve, type LineEdit, type Patch } from './versions'
 
 export interface Option { title: string; why: string; patch: Patch; rule: string }
 export interface Reply { answer: string; options: Option[] }
@@ -18,7 +18,7 @@ export interface Context {
 }
 export interface Turn { q: string; a: string }
 
-const EDIT = { type: 'OBJECT', properties: { i: { type: 'INTEGER' }, label: { type: 'STRING' }, text: { type: 'STRING' } }, required: ['i', 'text'] }
+const EDIT = { type: 'OBJECT', properties: { i: { type: 'INTEGER' }, label: { type: 'STRING' }, text: { type: 'STRING' }, cut: { type: 'BOOLEAN' } }, required: ['i', 'text'] }
 export const SCHEMA = {
   type: 'OBJECT',
   properties: {
@@ -38,7 +38,7 @@ HOW TO ANSWER
 - Write "answer" in French, very short: the cook reads it on a phone with wet hands. At most 5 short lines, or a short numbered list. No preamble.
 - Recipe text you write (mise en place lines and steps) stays in English, in the card's concise style and units (grams first, then kitchen or whole units).
 - Amounts in recipe text are for the card's yield. The app scales them on screen; never rescale them yourself.
-- Put any change to the recipe in "options". Each option lists only the lines that change, by their number as shown (starting at 0). To add a line, use the next number after the last one. Never renumber, never delete: rewrite a line instead. Keep step labels short.
+- Put any change to the recipe in "options". Each option lists only the lines that change, by their number as shown (starting at 0). To add a line, use the next number after the last one. To remove a line, give its number with "cut": true and "text": "". Never renumber: lines you do not list stay exactly as they are, so when you merge or drop steps, cut every line that no longer applies, and never write a line that repeats one you leave in place. Keep step labels short; the label goes only in "label", never at the start of "text".
 - No change needed: "options" is empty.
 - "rule": one short English sentence for the cook's general rules, only when the change reflects a lasting preference that applies to every recipe. Otherwise "".
 
@@ -85,17 +85,37 @@ export function askBody(s: Settings, c: Context, question: string, previous?: Tu
 export const swapQuestion = (ingredient: string, line: number) =>
   `I don't have: ${ingredient} (mise en place line ${line}). Give 1 to 3 substitutes, best first, using what is on the card, the pantry staples or my tools. Each option: the new amounts (rewrite the mise line) and any step that must change. In "answer", one short line per option.`
 
-/** Keeps only what the app can use: valid line numbers, text present, at most 3 options. */
+/** "Fill — Spinach…" under the label "Fill" is just "Spinach…". */
+function withoutLabel(text: string, label = ''): string {
+  const l = label.trim()
+  if (!l || !text.toLowerCase().startsWith(l.toLowerCase())) return text
+  return text.slice(l.length).match(/^(?:\s*[—–:]|\s+-)\s+(\S.*)$/s)?.[1] ?? text
+}
+
+/** Old steps a rewritten step now repeats word for word are removed, so nothing shows twice. */
+function dropRepeats(edits: LineEdit[], steps: Recipe['steps']): LineEdit[] {
+  const same = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim()
+  const repeats = steps.flatMap((old, i) => (!edits.some((e) => e.i === i)
+    && edits.some((e) => !e.cut && same(e.text) === same(old.text) && same(e.label ?? steps[e.i]?.label ?? '') === same(old.label)) ? [{ i, text: '', cut: true }] : []))
+  return [...edits, ...repeats]
+}
+
+/** Keeps only what the app can use: valid line numbers, text present (or a removal), at most 3 options. */
 export function parseReply(raw: unknown, r: Pick<Recipe, 'mise' | 'steps'>): Reply {
   const j = (raw && typeof raw === 'object' ? raw : {}) as Record<string, any>
   const edits = (list: unknown, max: number): LineEdit[] =>
     (Array.isArray(list) ? list : [])
-      .filter((e) => e && Number.isInteger(e.i) && e.i >= 0 && e.i <= max && typeof e.text === 'string' && e.text.trim())
-      .map((e) => ({ i: e.i, text: String(e.text).trim(), ...(typeof e.label === 'string' && e.label.trim() ? { label: e.label.trim() } : {}) }))
+      .filter((e) => e && Number.isInteger(e.i) && e.i >= 0 && (e.cut === true ? e.i < max : e.i <= max && typeof e.text === 'string' && e.text.trim()))
+      .map((e) => (e.cut === true ? { i: e.i, text: '', cut: true } : { i: e.i, text: String(e.text).trim(), ...(typeof e.label === 'string' && e.label.trim() ? { label: e.label.trim() } : {}) }))
+  const stepEdits = (list: unknown): LineEdit[] => {
+    const found = dropRepeats(edits(list, r.steps.length).map((e) => ({ ...e, text: withoutLabel(e.text, e.label ?? r.steps[e.i]?.label) })), r.steps)
+    // A recipe always keeps at least one step.
+    return resolve(r, { steps: found }).recipe.steps.length ? found : found.filter((e) => !e.cut)
+  }
   const options: Option[] = (Array.isArray(j.options) ? j.options : []).map((o: any) => ({
     title: String(o?.title ?? '').trim() || 'Modification',
     why: String(o?.why ?? '').trim(),
-    patch: { mise: edits(o?.mise, r.mise.length), steps: edits(o?.steps, r.steps.length) },
+    patch: { mise: edits(o?.mise, r.mise.length), steps: stepEdits(o?.steps) },
     rule: String(o?.rule ?? '').trim(),
   })).filter((o: Option) => o.patch.mise!.length || o.patch.steps!.length || o.rule).slice(0, 3)
   return { answer: String(j.answer ?? '').trim(), options }

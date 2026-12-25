@@ -3,8 +3,8 @@
 import { createStore } from './store'
 import type { Recipe, Step } from './recipes'
 
-/** Lines to replace (or add at the end), by position. */
-export interface LineEdit { i: number; label?: string; text: string }
+/** Lines to replace, add at the end, or remove (cut), by position. */
+export interface LineEdit { i: number; label?: string; text: string; cut?: boolean }
 export interface Patch { mise?: LineEdit[]; steps?: LineEdit[] }
 
 export interface Version { at: number; summary: string; mise: string[]; steps: Step[] }
@@ -13,21 +13,41 @@ export interface History { list: Version[]; active: number }
 
 export const versions = createStore<Record<string, History>>({}, 'versions')
 
-export function applyPatch<T extends Pick<Recipe, 'mise' | 'steps'>>(r: T, p?: Patch): T {
-  if (!p || (!p.mise?.length && !p.steps?.length)) return r
-  const mise = [...r.mise], steps = [...r.steps]
-  for (const e of [...(p.mise ?? [])].sort((a, b) => a.i - b.i)) {
-    const text = e.text.trim()
+type Card = Pick<Recipe, 'mise' | 'steps'>
+
+/** `from[k]`: the position line k had before the edits. Added lines get positions after the last one. */
+function applyEdits<T>(old: T[], edits: LineEdit[] = [], make: (e: LineEdit, text: string, was?: T) => T): { list: T[]; from: number[] } {
+  const lines = old.map((line, i) => ({ line, i })), cut = new Set<number>()
+  for (const e of [...edits].sort((a, b) => a.i - b.i)) {
+    const text = e.text.trim(), known = e.i >= 0 && e.i < old.length
+    if (e.cut) { if (known) cut.add(e.i); continue }
     if (!text) continue
-    if (e.i >= 0 && e.i < mise.length) mise[e.i] = text; else mise.push(text)
+    if (known) lines[e.i].line = make(e, text, old[e.i])
+    else lines.push({ line: make(e, text), i: Math.max(e.i, (lines.at(-1)?.i ?? -1) + 1) })
   }
-  for (const e of [...(p.steps ?? [])].sort((a, b) => a.i - b.i)) {
-    const text = e.text.trim()
-    if (!text) continue
-    if (e.i >= 0 && e.i < steps.length) steps[e.i] = { label: e.label?.trim() || steps[e.i].label, text }
-    else steps.push({ label: e.label?.trim() || 'Extra', text })
+  const kept = lines.filter((l) => !cut.has(l.i))
+  return { list: kept.map((l) => l.line), from: kept.map((l) => l.i) }
+}
+
+/** The recipe with a patch applied, and where each of its lines comes from. */
+export function resolve<T extends Card>(r: T, p?: Patch) {
+  const mise = applyEdits(r.mise, p?.mise, (_, text) => text)
+  const steps = applyEdits<Step>(r.steps, p?.steps, (e, text, was) => ({ label: e.label?.trim() || was?.label || 'Extra', text }))
+  return { recipe: { ...r, mise: mise.list, steps: steps.list } as T, from: { mise: mise.from, steps: steps.from } }
+}
+
+export function applyPatch<T extends Card>(r: T, p?: Patch): T {
+  return !p || (!p.mise?.length && !p.steps?.length) ? r : resolve(r, p).recipe
+}
+
+/** An edit written against `r` with `on` already applied, renumbered for `r` itself (removed lines shift the numbers). */
+export function renumber(r: Card, on: Patch | undefined, p: Patch): Patch {
+  const { from } = resolve(r, on)
+  const move = (edits: LineEdit[] = [], at: number[], size: number) => {
+    let next = Math.max(size - 1, ...at) + 1
+    return [...edits].sort((a, b) => a.i - b.i).map((e) => ({ ...e, i: e.i < at.length ? at[e.i] : next++ }))
   }
-  return { ...r, mise, steps }
+  return { mise: move(p.mise, from.mise, r.mise.length), steps: move(p.steps, from.steps, r.steps.length) }
 }
 
 /** Patches stack: a later edit to the same line wins. */
@@ -46,11 +66,13 @@ export function current(r: Recipe, all = versions.get()): Recipe {
 }
 export const versionNumber = (r: Recipe, all = versions.get()) => (historyOf(r.number, all)?.active ?? -1) + 1
 
-/** Positions whose text differs between two versions of a recipe. */
-export function changed(before: Pick<Recipe, 'mise' | 'steps'>, after: Pick<Recipe, 'mise' | 'steps'>) {
+/** What a patch changes: positions (in the patched recipe) of new or rewritten lines, and how many lines it removes. */
+export function changed(before: Card, p?: Patch) {
+  const { recipe: after, from } = resolve(before, p)
   return {
-    mise: after.mise.map((m, i) => (m !== before.mise[i] ? i : -1)).filter((i) => i >= 0),
-    steps: after.steps.map((s, i) => (s.text !== before.steps[i]?.text || s.label !== before.steps[i]?.label ? i : -1)).filter((i) => i >= 0),
+    mise: after.mise.flatMap((m, k) => (m !== before.mise[from.mise[k]] ? [k] : [])),
+    steps: after.steps.flatMap((s, k) => { const was = before.steps[from.steps[k]]; return s.text !== was?.text || s.label !== was?.label ? [k] : [] }),
+    removed: before.mise.filter((_, i) => !from.mise.includes(i)).length + before.steps.filter((_, i) => !from.steps.includes(i)).length,
   }
 }
 

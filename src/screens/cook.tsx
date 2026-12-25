@@ -47,7 +47,7 @@ export function Cook() {
   }
   const kid = kidShare(), f = factor(r, s.portions, kid), done = allDone(s, r)
   // Lines changed for tonight only get a small tag.
-  const tonight = changed(current(baseRecipe(r.number)!), r)
+  const tonight = changed(current(baseRecipe(r.number)!), s.patch), edits = tonight.mise.length + tonight.steps.length + tonight.removed
   const ctx = { recipe: r, done: s.steps, current: at, factor: f, portions: portionsText(r, s.portions) }
   const miseLeft = r.mise.length - s.mise.length
   return (
@@ -61,7 +61,7 @@ export function Cook() {
           <Icon.people /><span class="grow"><b>{portionsText(r, s.portions)}</b>{!isCard(r, s.portions, kid) && <span class="scaled"> · quantités {times(f)}</span>}</span><span class="link">Changer</span>
         </button>
 
-        {tonight.mise.length + tonight.steps.length > 0 && <div class="fact tonightbar"><Icon.swap /><span class="grow">Changé ce soir : {tonight.mise.length + tonight.steps.length} ligne{tonight.mise.length + tonight.steps.length > 1 ? 's' : ''} (marquées « ce soir »). La recette et la liste de courses ne changent pas.</span><button class="link" onClick={clearTonight}>Annuler</button></div>}
+        {edits > 0 && <div class="fact tonightbar"><Icon.swap /><span class="grow">Changé ce soir : {edits} ligne{edits > 1 ? 's' : ''} (marquées « ce soir »{tonight.removed ? `, ${tonight.removed} supprimée${tonight.removed > 1 ? 's' : ''}` : ''}). La recette et la liste de courses ne changent pas.</span><button class="link" onClick={clearTonight}>Annuler</button></div>}
         {r.tools.length > 0 && <section><h2 class="label">Outils</h2><p class="text">{r.tools.join(', ')}</p></section>}
 
         {r.mise.length > 0 && <section>
